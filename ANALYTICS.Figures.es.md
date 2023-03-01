@@ -25,13 +25,14 @@ Se muestra un formulario con dos menús desplegables:
     * [Tests](#tests)
     * [Exámenes](#ex%C3%A1menes)
     * [Juegos](#juegos)
-    * [Encuestas](#encuestas)
+    * [Rúbricas](#rubricas)
     * [Timeline](#timeline)
     * [Seguidos / Seguidores](#seguidos--seguidores)
     * [Foros](#foros)
     * [Notificaciones](#notificaciones)
     * [Avisos](#avisos)
     * [Mensajes](#mensajes)
+    * [Encuestas](#encuestas)
     * [Webs / redes sociales](#webs--redes-sociales)
     * [Idioma](#idioma)
     * [Calendario](#calendario)
@@ -211,15 +212,14 @@ Esta estadística muestra la siguiente información sobre [juegos](ASSESSMENT.Ga
 * Número de asignaturas con juegos
 * Número medio de juegos por asignatura
 
-## Encuestas
+## Rúbricas
 
-Esta estadística muestra la siguiente información sobre [encuestas](ASSESSMENT.Surveys.es):
+Esta estadística muestra la siguiente información sobre [rúbricas](ASSESSMENT.Rubrics.es):
 
-* Número de encuestas
-* Número de asignaturas con encuestas
-* Número medio de encuestas por asignatura
-* Número medio de preguntas por encuesta
-* Número de notificaciones enviadas por correo
+* Número de rúbricas
+* Número de asignaturas con rúbricas
+* Número medio de rúbricas por asignatura
+* Número medio de criterios por rúbrica
 
 ## Timeline
 
@@ -327,6 +327,16 @@ Se muestra la siguiente información en las cinco columnas de la tabla:
 * Número de mensajes actuales no eliminados
 * Número de mensajes eliminados
 * Número total de mensajes
+* Número de notificaciones enviadas por correo
+
+## Encuestas
+
+Esta estadística muestra la siguiente información sobre [encuestas](ANALYTICS.Surveys.es):
+
+* Número de encuestas
+* Número de asignaturas con encuestas
+* Número medio de encuestas por asignatura
+* Número medio de preguntas por encuesta
 * Número de notificaciones enviadas por correo
 
 ## Webs / redes sociales
