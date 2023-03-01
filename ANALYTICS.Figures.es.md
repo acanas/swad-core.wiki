@@ -25,7 +25,7 @@ Se muestra un formulario con dos menús desplegables:
     * [Tests](#tests)
     * [Exámenes](#ex%C3%A1menes)
     * [Juegos](#juegos)
-    * [Rúbricas](#rubricas)
+    * [Rúbricas](#r%C3%BAbricas)
     * [Timeline](#timeline)
     * [Seguidos / Seguidores](#seguidos--seguidores)
     * [Foros](#foros)
