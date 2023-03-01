@@ -25,13 +25,14 @@ A form is shown with two drop-down menus:
     * [Tests](#tests)
     * [Exams](#exams)
     * [Games](#games)
-    * [Surveys](#surveys)
+    * [Rubrics](#rubrics)
     * [Timeline](#timeline)
     * [Followed / Followers](#followed--followers)
     * [Forums](#forums)
     * [Notifications](#notifications)
     * [Notices](#notices)
     * [Messages](#messages)
+    * [Surveys](#surveys)
     * [Webs / social networks](#webs--social-networks)
     * [Language](#language)
     * [Calendar](#calendar)
@@ -97,7 +98,7 @@ and the following columns:
 
 Lists of [institutions](COUNTRY.Institutions.en) ordered according to several criteria:
 
-* by number of centres
+* by number of centers
 * by number of degrees
 * by number of courses
 * by number of users in courses
@@ -211,15 +212,14 @@ This statistic displays the following information about [games](ASSESSMENT.Games
 * Number of courses with games
 * Average number of games per course
 
-## Surveys
+## Rubrics
 
-This statistic displays the following information about [surveys](ASSESSMENT.Surveys.en):
+This statistic displays the following information about [rubrics](ASSESSMENT.Rubrics.en):
 
-* Number of surveys
-* Number of courses with surveys
-* Average number of surveys per course
-* Average number of questions per survey
-* Number of notifications sent by email
+* Number of rubrics
+* Number of courses with rubrics
+* Average number of rubrics per course
+* Average number of criteria per rubric
 
 ## Timeline
 
@@ -236,8 +236,8 @@ and a row for each type of event published in the social timeline:
 * Unknown event
 * Public document file (institution)
 * Public shared file (institution)
-* Public document file (centre)
-* Public shared file (centre)
+* Public document file (center)
+* Public shared file (center)
 * Public document file (degree)
 * Public shared file (degree)
 * Public document file (course)
@@ -284,8 +284,8 @@ and a row for each type of forum:
 * SWAD, teachers
 * Institutions
 * Institutions, teachers
-* Centres
-* Centres, teachers
+* Centers
+* Centers, teachers
 * Degrees
 * Degrees, teachers
 * Courses
@@ -327,6 +327,16 @@ The following information is shown in the five columns of the table:
 * Number of current messages not deleted
 * Number of messages deleted
 * Total number of messages
+* Number of notifications sent by email
+
+## Surveys
+
+This statistic displays the following information about [surveys](ANALYTICS.Surveys.en):
+
+* Number of surveys
+* Number of courses with surveys
+* Average number of surveys per course
+* Average number of questions per survey
 * Number of notifications sent by email
 
 ## Webs / social networks
