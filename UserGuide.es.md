@@ -218,13 +218,13 @@ Información y documentación de la asignatura seleccionada:
 * [bibliografía](COURSE.Bibliography.es)
 * [FAQ (Frequently Asked Questions)](COURSE.FAQ.es)
 * [enlaces](COURSE.Links.es)
+* [sistema de evaluación](ASSESSMENT.System.es)
 * [horario de clases](COURSE.Timetable.es)
 
 ## Evaluación
 
 Evaluación de estudiantes de la asignatura seleccionada:
 
-* información del [sistema de evaluación](ASSESSMENT.System.es)
 * [actividades](ASSESSMENT.Assignments.es)
 * [proyectos](ASSESSMENT.Projects.es)
 * [convocatorias de examen](ASSESSMENT.Calls_for_exams.es)
@@ -232,7 +232,7 @@ Evaluación de estudiantes de la asignatura seleccionada:
 * [test de autoevaluación](ASSESSMENT.Tests.es)
 * [exámenes](ASSESSMENT.Exams.es)
 * [juegos](ASSESSMENT.Games.es)
-* [encuestas](ASSESSMENT.Surveys.es)
+* [rúbricas](ASSESSMENT.Rubrics.es)
 
 ## Archivos
 
@@ -287,6 +287,7 @@ Estadísticas y monitorización de accesos:
 * grandes [cifras](ANALYTICS.Figures.es) (utilización del sistema)
 * [estadísticas de titulaciones](ANALYTICS.Degrees.es)
 * [indicadores de asignaturas](ANALYTICS.Indicators.es)
+* [encuestas](ASSESSMENT.Surveys.es)
 * [estadísticas de acceso a la asignatura](ANALYTICS.Visits.es#accesos-a-la-asignatura)
     * por usuario, fecha, hora, acción,...
     * listado detallado de accesos
