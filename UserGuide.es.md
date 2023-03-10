@@ -218,7 +218,7 @@ Información y documentación de la asignatura seleccionada:
 * [bibliografía](COURSE.Bibliography.es)
 * [FAQ (Frequently Asked Questions)](COURSE.FAQ.es)
 * [enlaces](COURSE.Links.es)
-* [sistema de evaluación](ASSESSMENT.System.es)
+* [sistema de evaluación](COURSE.Assessment.es)
 * [horario de clases](COURSE.Timetable.es)
 
 ## Evaluación
@@ -287,7 +287,7 @@ Estadísticas y monitorización de accesos:
 * grandes [cifras](ANALYTICS.Figures.es) (utilización del sistema)
 * [estadísticas de titulaciones](ANALYTICS.Degrees.es)
 * [indicadores de asignaturas](ANALYTICS.Indicators.es)
-* [encuestas](ASSESSMENT.Surveys.es)
+* [encuestas](ANALYTICS.Surveys.es)
 * [estadísticas de acceso a la asignatura](ANALYTICS.Visits.es#accesos-a-la-asignatura)
     * por usuario, fecha, hora, acción,...
     * listado detallado de accesos
