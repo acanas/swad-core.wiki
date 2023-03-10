@@ -1,4 +1,4 @@
-[English](ASSESSMENT.System.en) | [**Español**](ASSESSMENT.System.es)
+[English](COURSE.Assessment.en) | [**Español**](COURSE.Assessment.es)
 
 # Información sobre el sistema de evaluación
 
