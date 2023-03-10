@@ -1,8 +1,8 @@
-[**English**](ASSESSMENT.Surveys.en) | [Español](ASSESSMENT.Surveys.es)
+[**English**](ANALYTICS.Surveys.en) | [Español](ANALYTICS.Surveys.es)
 
 # Surveys
 
-In **ASSESSMENT > Surveys** teachers and administrators can create anonymous surveys for students or teachers.
+In **ANALYTICS > Surveys** teachers and administrators can create anonymous surveys for students or teachers.
 
 If you are inside a course, you can choose to list either the surveys for the [groups](USERS.Groups.en) to which you belong (_Only my groups_) or all the surveys for the course (_All groups_).
 
