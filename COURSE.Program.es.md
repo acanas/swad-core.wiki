@@ -24,11 +24,12 @@ Bajo la descripción de cada ítem aparece un recuadro con una **lista de recurs
 * Una **convocatoria de examen** ([EVALUACIÓN > Convocatorias](ASSESSMENT.Calls_for_exams.es))
 * Un **examen** ([EVALUACIÓN > Exámenes](ASSESSMENT.Exams.es))
 * Un **juego** ([EVALUACIÓN > Juegos](ASSESSMENT.Games.es))
-* Una **encuesta** ([EVALUACIÓN > Encuestas](ASSESSMENT.Surveys.es))
+* Una **rúbrica** ([EVALUACIÓN > Rúbricas](ASSESSMENT.Rubrics.es))
 * Un **documento** de la asignatura ([ARCHIVOS > Documentos](FILES.Documents.es))
 * Un archivo de **calificaciones** ([ARCHIVOS > Calificaciones](FILES.Marks.es))
 * Un evento de **control de asistencia** ([USUARIOS > Asistencia](USERS.Attendance.es))
 * Una **hebra del foro** de usuarios de la asignatura ([COMUNICACIÓN > Foros](COMMUNICATION.Forums.es))
+* Una **encuesta** ([ANÁLISIS > Encuestas](ANALYTICS.Surveys.es))
 
 ### Edición de recursos 
 En el modo de edición puede pulsar en el icono _Editar_ (lápiz) de la esquina superior izquierda de dicho recuadro de recursos para editarlos. Junto a cada recurso del ítem aparecerán los siguientes iconos que permiten su edición:
@@ -39,7 +40,7 @@ En el modo de edición puede pulsar en el icono _Editar_ (lápiz) de la esquina 
 * _Subir_ (flecha arriba) para mover el recurso hacia arriba.
 * _Bajar_ (flecha abajo) para mover el recurso hacia abajo.
 
-Para añadir un enlace a un recurso es necesario que primero vaya a la sección de la plataforma donde se encuentre dicho recurso, lo seleccione, y pulse en el icono _Enlace_ (cadena). El enlace al recurso se añadirá a un portapapeles. Puede repetir esta acción con varios recursos a modo de carrito de la compra antes de enlazar desde el programa los recursos añadidos al portapapeles.
+Para añadir un enlace a un recurso es necesario que **primero vaya a la sección de la plataforma donde se encuentre dicho recurso, lo seleccione, y pulse en el icono _Enlace_ (cadena)**. El enlace al recurso se añadirá a un portapapeles. Puede repetir esta acción con varios recursos a modo de carrito de la compra antes de enlazar desde el programa los recursos añadidos al portapapeles.
 
 Una vez añadido uno o varios enlaces al portapapeles, vaya al programa y edítelo, luego vaya a un ítem y edite sus recursos, y finalmente vaya a un recurso y edite el enlace. Bajo el recuadro de edición del título del enlace aparecerá una lista con:
 
@@ -47,6 +48,12 @@ Una vez añadido uno o varios enlaces al portapapeles, vaya al programa y edíte
 * un enlace vacío para eliminar el enlace actual
 * todos los enlaces copiados al portapapeles
 
-Conforme vaya asignando los enlaces, irán desapareciendo del portapapeles. Si quiere usar el mismo enlace en dos sitios distintos, tiene que volver a copiarlo en el portapapeles desde su lugar de origen.
+### Portapapeles de recursos
+
+El portapapeles de recursos contiene todos los enlaces que haya ido copiando desde las distintas secciones de la plataforma con el icono _Enlace_ (cadena) y que aún no hayan sido asignados a items del programa. Conforme vaya asignando los enlaces a ítems del programa, estos irán desapareciendo del portapapeles. Por ello, si quiere usar el mismo enlace en dos sitios distintos, tiene que volver a copiarlo en el portapapeles desde su lugar de origen.
+
+Cuando edita el programa, puede ver el contenido del portapapeles de recursos pulsando en el icono _Portapapeles_ situado en la esquina superior izquierda del recuadro del programa. Aparecerá un recuadro **Portapapeles de recursos** con la lista de enlaces actual. Si desea eliminar el portapapeles, pulse en el icono _Borrar_ (papelera roja) de la esquina superior izquierda del portapapeles; no se le pedirá confirmación y obviamente sólo se eliminarán los vínculos a los objetos originales enlazados, no los propios objetos.
+
+
 
 
