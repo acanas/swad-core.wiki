@@ -50,9 +50,17 @@ Una vez añadido uno o varios enlaces al portapapeles, vaya al programa y edíte
 
 ### Portapapeles de recursos
 
-El portapapeles de recursos contiene todos los enlaces que haya ido copiando desde las distintas secciones de la plataforma con el icono _Enlace_ (cadena) y que aún no hayan sido asignados a items del programa. Conforme vaya asignando los enlaces a ítems del programa, estos irán desapareciendo del portapapeles. Por ello, si quiere usar el mismo enlace en dos sitios distintos, tiene que volver a copiarlo en el portapapeles desde su lugar de origen.
+El portapapeles de recursos contiene todos los enlaces que haya ido copiando desde las distintas secciones de la plataforma con el icono _Enlace_ (cadena) y que aún no hayan sido asignados a items del [programa](COURSE.Program.es) o a [criterios de rúbricas](#criterios). Para añadir un enlace a un recurso es necesario que **primero vaya a la sección de la plataforma donde se encuentre dicho recurso, lo seleccione, y pulse en el icono _Enlace_ (cadena)**. El enlace al recurso se añadirá al portapapeles. Puede repetir esta acción con varios recursos a modo de carrito de la compra antes de enlazarlos desde el programa o desde una rúbrica.
 
-Cuando edita el programa, puede ver el contenido del portapapeles de recursos pulsando en el icono _Portapapeles_ situado en la esquina superior izquierda del recuadro del programa. Aparecerá un recuadro **Portapapeles de recursos** con la lista de enlaces actual. Si desea eliminar el portapapeles, pulse en el icono _Borrar_ (papelera roja) de la esquina superior izquierda del portapapeles; no se le pedirá confirmación y obviamente sólo se eliminarán los vínculos a los objetos originales enlazados, no los propios objetos.
+Una vez añadido uno o varios enlaces al portapapeles, vaya al programa y edítelo, luego vaya a un ítem y edite sus recursos, y finalmente vaya a un recurso y edite el enlace. Bajo el recuadro de edición del título del enlace aparecerá una lista con:
+
+* el enlace actual
+* un enlace vacío para eliminar el enlace actual
+* todos los enlaces copiados al portapapeles
+
+Podrá seleccionar un enlace al recurso deseado. Conforme usted vaya asignando enlaces, estos irán desapareciendo del portapapeles. Por ello, si quiere usar el mismo enlace en dos sitios distintos, tendrá que volver a copiarlo en el portapapeles desde su lugar de origen.
+
+Al editar el programa, puede ver el contenido del portapapeles de recursos pulsando en el icono _Portapapeles_ situado en la esquina superior izquierda del recuadro del programa. Aparecerá un recuadro **Portapapeles de recursos** con la lista de enlaces actual. Si desea eliminar el portapapeles, pulse en el icono _Borrar_ (papelera roja) de la esquina superior izquierda del portapapeles; no se le pedirá confirmación y obviamente sólo se eliminarán los vínculos a los objetos originales enlazados, no los propios objetos.
 
 
 
