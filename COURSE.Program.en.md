@@ -24,11 +24,12 @@ Under the description of each item there is a box with the list of associated re
 * An **exam call** ([ASSESSMENT > Calls](ASSESSMENT.Calls_for_exams.en))
 * An **exam** ([ASSESSMENT > Exams](ASSESSMENT.Exams.en))
 * A **game** ([ASSESSMENT > Games](ASSESSMENT.Games.en))
-* A **survey** ([ASSESSMENT > Surveys](ASSESSMENT.Surveys.en))
+* A **rubric** ([ASSESSMENT > Rubrics](ASSESSMENT.Rubrics.en))
 * A **document** of the subject ([FILES > Documents](FILES.Documents.en))
 * A file of **marks/grades** ([FILES > Marks](FILES.Marks.en))
 * An **attendance control** event ([USERS > Attendance](USERS.Attendance.en))
 * A **thread of the forum** of users of the subject ([COMMUNICATION > Forums](COMMUNICATION.Forums.en))
+* A **survey** ([ANALYTICS > Surveys](ANALYTICS.Surveys.en))
 
 ### Resource edition
 
@@ -40,7 +41,7 @@ In edit mode you can click the _Edit_ (pencil) icon in the upper left corner of 
 * _Up_ (up arrow) to move the resource up.
 * _Down_ (down arrow) to move the resource down.
 
-To add a link to a resource, you must first go to the section of the platform where the resource is located, select it, and click on the _Link_ (chain) icon. The link to the resource will be added to a clipboard. You can repeat this action with several resources as a shopping cart before linking the resources added to the clipboard from the program.
+To add a link to a resource, **you must first go to the section of the platform where the resource is located, select it, and click on the _Link_ (chain) icon**. The link to the resource will be added to a clipboard. You can repeat this action with several resources as a shopping cart before linking the resources added to the clipboard from the program.
 
 Once you have added one or more links to the clipboard, go to the program and edit it, then go to an item and edit its resources, and finally go to a resource and edit the link. Below the link title edit box a list will appear with:
 
@@ -48,4 +49,8 @@ Once you have added one or more links to the clipboard, go to the program and ed
 * an empty link to remove the current link
 * all links copied to clipboard
 
-As you assign the links, they will disappear from the clipboard. If you want to use the same link on two different sites, you have to copy it back to the clipboard from where it came from.
+### Resource clipboard
+
+The resource clipboard contains all the links that have been copied from the different sections of the platform with the _Link_ (chain) icon and that have not yet been assigned to program items. As you assign links to program items, they will disappear from the clipboard. So if you want to use the same link on two different sites, you have to copy it back to the clipboard from where it came from.
+
+When editing the program, you can view the contents of the resource clipboard by clicking the _Clipboard_ icon in the upper left corner of the program box. A **Resource clipboard** box will appear with the list of current links. If you want to delete the clipboard, click on the _Delete_ (red trash can) icon in the upper left corner of the clipboard; you will not be prompted for confirmation and obviously only the links to the original linked objects will be removed, not the objects themselves.
