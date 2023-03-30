@@ -50,7 +50,7 @@ In [PROFILE > Settings](PROFILE.Settings.en) you can change your settings on lan
 ### 6. Create new courses
 
 Before creating a course, check if it already exists:
-* You can [search](Search.en) the name of the course.
+* You can [search](START.Search.en) the name of the course.
 * You can navigate the hierarchy by clicking on the links at the top center: Platform > [Country](SYSTEM.Countries.en) > [Institution](COUNTRY.Institutions.en) > [Center](INSTITUTION.Centers.en) > [Degree](CENTER.Degrees.en) > [Course](DEGREE.Courses.en).
 
 If you can not find your institution, center, degree or course, you can create them:
