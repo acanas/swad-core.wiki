@@ -50,7 +50,7 @@ En [PERFIL > Ajustes](PROFILE.Settings.es) puede cambiar sus ajustes sobre idiom
 ### 6. Crear nuevas asignaturas
 
 Antes de crear una asignatura, compruebe si ya existe:
-* Puede [buscar](Search.es) el nombre de la asignatura.
+* Puede [buscar](START.Search.es) el nombre de la asignatura.
 * Puede navegar por la jerarquía pulsando en los enlaces de la parte superior central: Plataforma > [País](SYSTEM.Countries.es) > [Institución](COUNTRY.Institutions.es) > [Centro](INSTITUTION.Centers.es) > [Titulación](CENTER.Degrees.es) > [Asignatura](DEGREE.Courses.es).
 
 Si no encuentra su institución, centro, titulación o asignatura, puede crearlos:
