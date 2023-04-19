@@ -13,7 +13,7 @@ Each of the rows of the list contains the following columns:
 
 # Editing degrees
 
-Any user can add a degree by clicking on the _Edit_ icon in the upper left corner of the box or the _Create another degree_ button at the end of the list.
+Any user can add a degree by clicking on the _Edit_ icon in the upper left corner of the box.
 
 First SWAD shows a form to **create a new degree**, with the following fields:
 
