@@ -16,7 +16,7 @@ Cada una de las filas del litado contiene las siguientes columnas:
 
 # Editar instituciones
 
-Cualquier usuario puede añadir una institución pulsando en el icono _Editar_ de la esquina superior izquierda del recuadro o en el botón _Crear otra institución_ del final del listado.
+Cualquier usuario puede añadir una institución pulsando en el icono _Editar_ de la esquina superior izquierda del recuadro.
 
 En primer lugar SWAD muestra un formulario para **crear una nueva institución**, con los siguientes campos:
 
