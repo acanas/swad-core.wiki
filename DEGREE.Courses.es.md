@@ -17,7 +17,7 @@ Cada una de las filas del listado contiene la siguiente información:
 
 ## Editar asignaturas
 
-Puede crear nuevas asignaturas y editar las existentes pulsando en el icono _Editar_ (lápiz) de la esquina superior izquierda de la lista de asignaturas (**TITULACIÓN > Asignaturas**) o el botón _Crear otra asignatura_ al final de la lista.
+Puede crear nuevas asignaturas y editar las existentes pulsando en el icono _Editar_ (lápiz) de la esquina superior izquierda de la lista de asignaturas (**TITULACIÓN > Asignaturas**).
 
 ### Crear una nueva asignatura
 
