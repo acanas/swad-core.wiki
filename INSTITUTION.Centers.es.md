@@ -16,7 +16,7 @@ Cada una de las filas del listado contiene las siguientes columnas:
 
 # Editar centros
 
-Cualquier usuario puede añadir un centro pulsando en el icono _Editar_ (lápiz) de la esquina superior izquierda del recuadro o en el botón _Crear otro centro_ del final del listado.
+Cualquier usuario puede añadir un centro pulsando en el icono _Editar_ (lápiz) de la esquina superior izquierda del recuadro.
 
 SWAD primero muestra un formulario para **crear un nuevo centro**, con los siguientes campos:
 
