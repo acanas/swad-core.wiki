@@ -13,7 +13,7 @@ Cada una de las filas del listado contiene las siguientes columnas:
 
 # Editar titulaciones
 
-Cualquier usuario puede añadir una titulación pulsando en el icono _Editar_ de la esquina superior izquierda del recuadro o en el botón _Crear otra titulación_ al final del listado.
+Cualquier usuario puede añadir una titulación pulsando en el icono _Editar_ de la esquina superior izquierda del recuadro.
 
 En primer lugar SWAD muestra un formulario para **crear una nueva titulación**, con los siguientes campos:
 
