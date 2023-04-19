@@ -17,7 +17,7 @@ Each of the rows of the list contains the following columns:
 
 ## Edit courses
 
-You can create new courses and edit existing courses by clicking on the _Edit_ icon (pencil) in the upper left corner of the list of courses (**DEGREE > Courses**) or the _Create another course_ button at the end of the list.
+You can create new courses and edit existing courses by clicking on the _Edit_ icon (pencil) in the upper left corner of the list of courses (**DEGREE > Courses**).
 
 ### Create a new course
 
