@@ -12,10 +12,10 @@ You can sort the list of places by the name of the place or by the number of cen
 
 Institution administrators and system administrators can edit places by clicking on the _Edit_ icon (pencil) in the upper left corner.
 
-When you click on _Edit_, two boxes appear:
-* **Place**. The first box allows you to **add a new place** by filling in the following columns and then clicking on the _Create place_ button:
+When you click on _Edit_, a **Places** box appears that contains:
+* A first box that allows you to **add a new place** by filling in the following columns and then clicking on the _Create place_ button:
     * **Short name**. Short name of the place. If it is not very long, it will usually match the full name.
     * **Full name**. Full name of the place.
-* **Places**. The second box allows you to **edit the existing places**. You can change the short name and the long name of a place by clicking on one of those names and typing on it.
+* A list that allows you to **edit existing places**. You can change the short name and the long name of a place by clicking on one of those names and typing on it.
 
 To **remove** a place, click on the _Remove_ icon (red cross). No confirmation is required. You can only remove a place if there are no centers associated with that place.
