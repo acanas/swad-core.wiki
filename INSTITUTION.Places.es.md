@@ -2,9 +2,7 @@
 
 # Lugares / sedes
 
-Para llegar a esta opción tiene que ir a [**INSTITUCIÓN > Centros**](INSTITUTION.Centres.es) y pulsar el icono _Lugares / sedes_ (símbolo de ubicación en un mapa) situado en la esquina superior izquierda del recuadro _Centros_.
-
-La opción lista los lugares o sedes de la [institución](INSTITUTION.Information.es) seleccionada y el número de [centros](INSTITUTION.Centres.es) en cada lugar o sede. Un lugar puede ser un emplazamiento, ciudad, campus o sede de la institución y engloba un conjunto de centros. Cada centro estará asociado con un lugar.
+La opción **INSTITUCIÓN > Lugares** lista los lugares o sedes de la [institución](INSTITUTION.Information.es) seleccionada y el número de [centros](INSTITUTION.Centres.es) en cada lugar o sede. Un lugar puede ser un emplazamiento, ciudad, campus o sede de la institución y engloba un conjunto de centros. Cada centro estará asociado con un lugar.
 
 Puede ordenar la lista de lugares por el nombre del lugar o bien por el número de centros (opción por omisión). Para cambiar el criterio de ordenación, pulse en el encabezado de una de las dos columnas.
 
