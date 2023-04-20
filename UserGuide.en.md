@@ -174,7 +174,7 @@ Global configuration and administration of countries:
 * list of [pending institutions, centers, degrees and courses](SYSTEM.Pending.en)
 * listing and editing [banners](SYSTEM.Banners.en)
 * listing and editing [system links](SYSTEM.Links.en)
-* listing and editing [plugins](http://openswad.org/ws/)
+* listing and editing [plugins](SYSTEM.Plugins.en)
 * removing [old unused courses](SYSTEM.Maintenance.en#eliminate-old-courses)
 
 ## Country
