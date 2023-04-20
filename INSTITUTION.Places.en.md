@@ -18,4 +18,4 @@ When you click on _Edit_, a **Places** box appears that contains:
     * **Full name**. Full name of the place.
 * A list that allows you to **edit existing places**. You can change the short name and the long name of a place by clicking on one of those names and typing on it.
 
-To **remove** a place, click on the _Remove_ icon (red cross). No confirmation is required. You can only remove a place if there are no centers associated with that place.
+To **remove** a place, click on the _Remove_ icon (red trash can). No confirmation is required. You can only remove a place if there are no centers associated with that place.
