@@ -12,7 +12,7 @@ Puede ordenar la lista de lugares por el nombre del lugar o bien por el número 
 
 Los administradores de la institución seleccionada y los administradores del sistema pueden editar los lugares pulsando en el icono _Editar_ (lápiz) de la esquina superior izquierda.
 
-Al pulsar en _Editar_ aparece un recuadros **Lugares / sedes** que contiene:
+Al pulsar en _Editar_ aparece un recuadro **Lugares / sedes** que contiene:
 * Un primer recuadro que permite **añadir un nuevo lugar** rellenando las siguientes columnas y pulsando después en el botón _Crear lugar_:
     * **Nombre breve**. Nombre breve del lugar. Si el nombre del lugar no es muy largo, normalmente el nombre breve coincide con el nombre completo.
     * **Nombre completo**. Nombre completo del lugar.
