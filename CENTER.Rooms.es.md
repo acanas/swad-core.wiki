@@ -16,4 +16,4 @@ Cada una de las filas del listado contiene las siguientes columnas:
 
 # Editar salas
 
-Los administradores del centro, administradores de institución o administradores globales pueden añadir una sala pulsando en el icono _Editar_ de la esquina superior izquierda del recuadro o en el botón _Nueva sala_ al final del listado.
+Los administradores del centro, administradores de institución o administradores globales pueden añadir una sala pulsando en el icono _Editar_ de la esquina superior izquierda del recuadro.
