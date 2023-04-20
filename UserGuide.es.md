@@ -172,7 +172,7 @@ Configuración global y administración de países:
 * listado de [instituciones, centros, titulaciones y asignaturas pendientes](SYSTEM.Pending.es)
 * listado y edición de [banners](SYSTEM.Banners.es)
 * listado y edición de [enlaces del sistema](SYSTEM.Links.es)
-* listado y edición de [plugins](http://openswad.org/ws/)
+* listado y edición de [complementos](SYSTEM.Plugins.es)
 * eliminación de [asignaturas antiguas sin uso](SYSTEM.Maintenance.es#eliminar-asignaturas-antiguas)
 
 ## País
