@@ -12,4 +12,4 @@ Cada una de las filas del listado contiene las siguientes columnas:
 
 # Editar edificios
 
-Los administradores del centro, administradores de institución o administradores globales pueden añadir un edificio pulsando en el icono _Editar_ de la esquina superior izquierda del recuadro o en el botón _Nuevo edificio_ al final del listado.
+Los administradores del centro, administradores de institución o administradores globales pueden añadir un edificio pulsando en el icono _Editar_ de la esquina superior izquierda del recuadro.
