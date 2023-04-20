@@ -18,4 +18,4 @@ Al pulsar en _Editar_ aparece un recuadro **Lugares / sedes** que contiene:
     * **Nombre completo**. Nombre completo del lugar.
 * Una lista que permite **editar los lugares existentes**. Puede cambiar el nombre breve y el nombre largo de un lugar pulsando sobre uno de dichos nombres y escribiendo encima.
 
-Para **eliminar** un lugar, pulse en el icono _Eliminar_ (aspa roja). No se pide confirmación. Sólo podrá eliminar un lugar si no hay centros asociados con ese lugar.
+Para **eliminar** un lugar, pulse en el icono _Eliminar_ (papelera roja). No se pide confirmación. Sólo podrá eliminar un lugar si no hay centros asociados con ese lugar.
