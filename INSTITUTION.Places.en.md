@@ -2,9 +2,7 @@
 
 # Places
 
-To reach this option you have to go to [**INSTITUTION > Centers**](INSTITUTION.Centers.en) and click on the icon _Places_ (symbol of location in a map) located in the upper left corner of the _Centers_ box.
-
-The option lists the places of the selected [institution](INSTITUTION.Information.en) and the number of [centers](INSTITUTION.Centers.en) in each place. A place may be a location, a city, a campus or the headquarters of the institution and comprises a group of centers. Each center will be associated with a place.
+The **INSTITUTION > Places** option lists the places of the selected [institution](INSTITUTION.Information.en) and the number of [centers](INSTITUTION.Centers.en) in each place. A place may be a location, a city, a campus or the headquarters of the institution and comprises a group of centers. Each center will be associated with a place.
 
 You can sort the list of places by the name of the place or by the number of centers (default option). To change the sorting criteria, click on the header of one of the two columns.
 
