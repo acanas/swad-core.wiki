@@ -12,4 +12,4 @@ Each of the rows in the list contains the following columns:
 
 # Edit buildings
 
-Center administrators, institution administrators or global administrators can add a building by clicking on the _Edit_ icon in the upper left corner of the box or on the _New building_ button at the end of the list. 
+Center administrators, institution administrators or global administrators can add a building by clicking on the _Edit_ icon in the upper left corner of the box. 
