@@ -21,7 +21,15 @@ To **create** a new exam and add it to the list of existing exams, click on the 
 
 Once filled in these fields, press the _Create exam_ button. A confirmation message, the same title and description edit box, and a second box to [add one or more set of questions](#sets-of-questions) to the newly created exam will be displayed. The new exam will also be displayed in the updated exam list.
 
-To **remove** an exam, click the _Remove_ icon (red trash can). You will be asked for confirmation.
+## Edit exam
+
+It is possible to remove, hide/show or edit each of the exams in the course.
+
+To **remove** an existing exam, click on the _Remove_ icon (red trash can). In order to effectively remove the exam you will have to confirm the removal by clicking on the _Remove exam_ button. Removing the exam involves removing all of its question sets, sessions, and results.
+
+To **hide** an existing exam, click on the _Hide_ icon (eye). To **show** a hidden exam, click on the _Show_ icon (strikethrough eye).
+
+To **edit** an existing exam, click on the _Edit_ icon (pencil). A form identical to the one shown to [create a new exam](#new-exam) will appear, allowing you to edit the title, the maximum grade and the description. When editing is complete, click on the _Save changes_ button. If the exam has no [sessions](#sessions), you can also edit its [questions](#questions). If it already has sessions, the question edition will remain locked until all its sessions are deleted.
 
 ## Sets of questions
 
@@ -48,16 +56,6 @@ Once the questions have been added, they will appear in the list of questions in
 If there is no [session](#sessions) for the exam, in each set of questions we can delete a question with the icon _Remove_ (red trash). If the exam already has [sessions](#sessions), it will not be possible to add or delete questions.
 
 The content of each question is copied to the set of questions and even if it is later edited or deleted in [ASSESSMENT > Questions](ASSESSMENT.Questions.en), the question will not change in the exam.
-
-## Edit exam
-
-It is possible to remove, hide/show or edit each of the exams in the course.
-
-To **remove** an existing exam, click on the _Remove_ icon (red trash can). In order to effectively remove the exam you will have to confirm the removal by clicking on the _Remove exam_ button. Removing the exam involves removing all of its question sets, sessions, and results.
-
-To **hide** an existing exam, click on the _Hide_ icon (eye). To **show** a hidden exam, click on the _Show_ icon (strikethrough eye).
-
-To **edit** an existing exam, click on the _Edit_ icon (pencil). A form identical to the one shown to [create a new exam](#new-exam) will appear, allowing you to edit the title, the maximum grade and the description. When editing is complete, click on the _Save changes_ button. If the exam has no [sessions](#sessions), you can also edit its [questions](#questions). If it already has sessions, the question edition will remain locked until all its sessions are deleted.
 
 ## Sessions
 
