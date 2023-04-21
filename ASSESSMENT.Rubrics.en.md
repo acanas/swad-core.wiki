@@ -12,6 +12,14 @@ To create a new rubric and add it to the list of existing rubrics, click on the 
 
 When you fill in these fields, click the _Create rubric_ button. A confirmation message, the same title and description editing box, and a second box to add one or more evaluable [criteria](#criteria) to the newly created rubric will be displayed. The new rubric will also show up in the updated rubric list.
 
+## Edit Rubric
+
+It is possible to remove or edit each of the rubrics of the course.
+
+To **remove** an existing rubric, click the _Remove_ icon (red trash can). To effectively remove the rubric you will have to confirm the deletion by clicking on the _Remove rubric_ button. Removing the rubric means removing all related grades.
+
+To **edit** an existing rubric, click the _Edit_ (pencil) icon. A form identical to the one shown for [create a new rubric](#new-rubric) will appear, allowing you to edit the title and description. When you finish editing, click the _Save Changes_ button.
+
 ## Criteria
 
 When editing a rubric, a **Criteria** box appears with a list of the evaluation criteria used in that rubric. At the end of such list a form appears to create a new criterion. The following icons are displayed to the left of each criterion that allow editing:
