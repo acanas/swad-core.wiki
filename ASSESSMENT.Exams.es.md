@@ -21,8 +21,6 @@ Para **crear** un nuevo examen y añadirlo a la lista de exámenes existentes pu
 
 Cuando rellene estos campos, pulse el botón _Crear examen_. Se mostrará un mensaje de confirmación, el mismo recuadro de edición del título y la descripción, y un segundo recuadro para [añadir uno o varios conjuntos de preguntas](#conjuntos-de-preguntas) al examen recién creado. El nuevo examen también se mostrará en la lista de exámenes actualizada.
 
-Para **eliminar** un examen, pulse el icono _Eliminar_ (papelera roja). Se le pedirá confirmación.
-
 ## Editar examen
 
 Es posible eliminar, ocultar/mostrar o editar cada uno de los exámenes de la asignatura.
