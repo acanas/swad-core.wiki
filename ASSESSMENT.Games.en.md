@@ -21,6 +21,16 @@ To **create** a new game and add it to the list of existing games, click on the 
 
 Once filled in these fields, press the _Create game_ button. A confirmation message, the same title and description edit box, and a second box to [add one or more questions](#questions) to the newly created game will be displayed. The new game will also be displayed in the updated game list.
 
+## Edit game
+
+It is possible to remove, hide/show or edit each of the games in the course.
+
+To **remove** an existing game, click on the _Delete_ icon (red trash can). To effectively eliminate the game you will have to confirm the deletion by clicking on the _Delete game_ button. The elimination of the game supposes the elimination of all its matches and results.
+
+To **hide** an existing game, click on the _Hide_ icon (eye). To **show** a hidden game, click on the _Show_ icon (strikethrough eye).
+
+To **edit** an existing game, click on the _Edit_ icon (pencil). A form identical to the one shown to [create a new game](#new-game) will appear, allowing you to edit the title, the maximum grade and the description. When editing is complete, click on the _Save changes_ button. If the game has no matches, you can also edit its [questions](#questions). If it already has matches, the question edition will remain locked until all its matches are deleted.
+
 ## Questions
 
 The questions of a game are taken from the [bank of test questions](ASSESSMENT.Questions.en). Only unique-choice questions can be used in games, with any number of options between 2 and 10.
@@ -34,16 +44,6 @@ Once the questions have been added, they will appear at the end of the game's li
 If there is no [match](#matches) for the game, in the list of questions we can delete a question with the _Remove_ icon (red trash can), edit the order in which the questions will appear in the game with the icons _Up_ (up arrow) and _Down_ (arrow below), and edit the content of a question with the _Edit_ (pencil) icon. If the game already has matches, it will not be possible to add questions, delete them, or modify their order.
 
 The content of a question can be edited at any time in [ASSESSMENT > Questions > Edit](ASSESSMENT.Questions.en#writing-a-question). However, if the question has already been used in any match it is not advisable to edit it except to correct important errors. The manipulation of questions already answered could cause confusion in the feedback given in the [results of the test exams](ASSESSMENT.Tests.en#results) and in the [results of the matches](#results), because the feedback always shows the latest version of the content of the question and not the one at the time the student answered. Therefore, any question modified at a date after the completion of a test exam or game match will appear in these results with an indication that it has been altered.
-
-## Edit game
-
-It is possible to remove, hide/show or edit each of the games in the course.
-
-To **remove** an existing game, click on the _Delete_ icon (red trash can). To effectively eliminate the game you will have to confirm the deletion by clicking on the _Delete game_ button. The elimination of the game supposes the elimination of all its matches and results.
-
-To **hide** an existing game, click on the _Hide_ icon (eye). To **show** a hidden game, click on the _Show_ icon (strikethrough eye).
-
-To **edit** an existing game, click on the _Edit_ icon (pencil). A form identical to the one shown to [create a new game](#new-game) will appear, allowing you to edit the title, the maximum grade and the description. When editing is complete, click on the _Save changes_ button. If the game has no matches, you can also edit its [questions](#questions). If it already has matches, the question edition will remain locked until all its matches are deleted.
 
 ## Matches
 
