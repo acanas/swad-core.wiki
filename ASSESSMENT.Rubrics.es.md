@@ -12,6 +12,14 @@ Para **crear** una nueva rúbrica y añadirla a la lista de rúbricas existentes
 
 Cuando rellene estos campos, pulse el botón _Crear rúbrica_. Se mostrará un mensaje de confirmación, el mismo recuadro de edición del título y la descripción, y un segundo recuadro para [añadir uno o varios criterios evaluables](#criterios) a la rúbrica recién creada. La nueva rúbrica también se mostrará en la lista de rúbricas actualizada.
 
+## Editar rúbrica
+
+Es posible eliminar o editar cada una de las rúbricas de la asignatura.
+
+Para **eliminar** una rúbrica existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente la rúbrica tendrá que confirmar la eliminación pulsando en el botón _Eliminar rúbrica_. La eliminación de la rúbrica supone la eliminación de todas las calificaciones relacionadas.
+
+Para **editar** una rúbrica existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear una nueva rúbrica](#nueva-rúbrica), que permite editar el título y la descripción. Cuando finalice la edición, pulse en el botón _Guardar cambios_.
+
 ## Criterios
 
 Al editar una rúbrica aparece un recuadro **Criterios** con un listado de los criterios de evaluación usados en dicha rúbrica. Al final de dicho listado aparece un formulario para crear un nuevo criterio. A la izquierda de cada criterio se muestran los siguientes iconos que permiten su edición:
