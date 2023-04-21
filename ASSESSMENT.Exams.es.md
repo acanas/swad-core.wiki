@@ -23,6 +23,16 @@ Cuando rellene estos campos, pulse el botón _Crear examen_. Se mostrará un men
 
 Para **eliminar** un examen, pulse el icono _Eliminar_ (papelera roja). Se le pedirá confirmación.
 
+## Editar examen
+
+Es posible eliminar, ocultar/mostrar o editar cada uno de los exámenes de la asignatura.
+
+Para **eliminar** un examen existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente el examen tendrá que confirmar la eliminación pulsando en el botón _Eliminar examen_. La eliminación del examen supone la eliminación de todos sus conjuntos de preguntas, sesiones y resultados.
+
+Para **ocultar** un examen existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un examen oculto, pulse en el icono _Mostrar_ (ojo tachado).
+
+Para **editar** un examen existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo exam](#nuevo-examen), que permite editar el título, la nota máxima, la visibilidad de los resultados y la descripción. Cuando finalice la edición, pulse en el botón _Guardar cambios_. Si el examen no tiene [sesiones](#sesiones), podrá además editar sus [preguntas](#preguntas). Si ya tiene sesiones, la edición de preguntas permanecerá bloqueada hasta que se eliminen todas sus sesiones.
+
 ## Conjuntos de preguntas
 
 Cada examen se compone de uno o varios conjuntos de preguntas. Un conjunto de preguntas está compuesto de una o varias preguntas importadas del [banco de preguntas](ASSESSMENT.Questions.es).
@@ -48,16 +58,6 @@ Una vez añadidas las preguntas, estas aparecerán en la lista de preguntas del 
 Si no existe ninguna [sesión](#sesiones) para el examen, en cada conjunto de preguntas podemos eliminar una pregunta con el icono _Eliminar_ (papelera roja). Si el examen ya tiene [sesiones](#sesiones), no será posible añadir preguntas ni eliminarlas.
 
 El contenido de cada pregunta se copia al conjunto de preguntas y aunque después se edite o se elimine en [EVALUACIÓN > Preguntas](ASSESSMENT.Questions.es), la pregunta no cambiará en el examen.
-
-## Editar examen
-
-Es posible eliminar, ocultar/mostrar o editar cada uno de los exámenes de la asignatura.
-
-Para **eliminar** un examen existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente el examen tendrá que confirmar la eliminación pulsando en el botón _Eliminar examen_. La eliminación del examen supone la eliminación de todos sus conjuntos de preguntas, sesiones y resultados.
-
-Para **ocultar** un examen existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un examen oculto, pulse en el icono _Mostrar_ (ojo tachado).
-
-Para **editar** un examen existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo exam](#nuevo-examen), que permite editar el título, la nota máxima, la visibilidad de los resultados y la descripción. Cuando finalice la edición, pulse en el botón _Guardar cambios_. Si el examen no tiene [sesiones](#sesiones), podrá además editar sus [preguntas](#preguntas). Si ya tiene sesiones, la edición de preguntas permanecerá bloqueada hasta que se eliminen todas sus sesiones.
 
 ## Sesiones
 
