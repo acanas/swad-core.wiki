@@ -21,6 +21,16 @@ Para **crear** un nuevo juego y añadirlo a la lista de juegos existentes pulse 
 
 Cuando rellene estos campos, pulse el botón _Crear juego_. Se mostrará un mensaje de confirmación, el mismo recuadro de edición del título y la descripción, y un segundo recuadro para [añadir una o varias preguntas](#preguntas) al juego recién creado. El nuevo juego también se mostrará en la lista de juegos actualizada.
 
+## Editar juego
+
+Es posible eliminar, ocultar/mostrar o editar cada uno de los juegos de la asignatura.
+
+Para **eliminar** un juego existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente el juego tendrá que confirmar la eliminación pulsando en el botón _Eliminar juego_. La eliminación del juego supone la eliminación de todas sus partidas y resultados.
+
+Para **ocultar** un juego existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un juego oculto, pulse en el icono _Mostrar_ (ojo tachado).
+
+Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego), que permite editar el título, la nota máxima, la visibilidad de los resultados y la descripción. Cuando finalice la edición, pulse en el botón _Guardar cambios_. Si el juego no tiene [partidas](#partidas), podrá además editar sus [preguntas](#preguntas). Si ya tiene partidas, la edición de preguntas permanecerá bloqueada hasta que se eliminen todas sus partidas.
+
 ## Preguntas
 
 Las preguntas de un juego se toman del [banco de preguntas de test](ASSESSMENT.Questions.es#editar-preguntas). En los juegos solo se pueden utilizar preguntas de elección única, con cualquier número de opciones entre 2 y 10.
@@ -34,16 +44,6 @@ Una vez añadidas las preguntas, estas aparecerán al final de la lista de pregu
 Si no existe ninguna [partida](#partidas) para el juego, en la lista de preguntas podemos eliminar una pregunta con el icono _Eliminar_ (papelera roja), editar el orden en que aparecerán las preguntas en el juego con los iconos _Subir_ (flecha arriba) y _Bajar_ (flecha abajo), y [editar el contenido de una pregunta](ASSESSMENT.Questions.es#escribir-una-pregunta) con el icono _Editar_ (lápiz). Si el juego ya tiene [partidas](#partidas), no será posible añadir preguntas, ni eliminarlas, ni modificar su orden.
 
 El contenido de una pregunta puede editarse en cualquier momento en [EVALUACIÓN > Questions > Editar](ASSESSMENT.Questions.es#escribir-una-pregunta). No obstante, si la pregunta ya se ha usado en alguna partida no es recomendable editarla salvo para corregir errores importantes. La manipulación de preguntas ya contestadas podría ocasionar confusiones en la realimentación dada en los [resultados de los exámenes de test](ASSESSMENT.Tests.es#resultados) y en los [resultados de las partidas de juegos](#resultados), debido a que en dicha realimentación siempre se muestra la última versión del contenido de la pregunta y no el que había en el momento en que el estudiante contestó. Por ello, cualquier pregunta modificada en una fecha posterior a la realización de un examen de test o una partida de juego, aparecerá en dichos resultados con una indicación de que ha sido alterada.
-
-## Editar juego
-
-Es posible eliminar, ocultar/mostrar o editar cada uno de los juegos de la asignatura.
-
-Para **eliminar** un juego existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente el juego tendrá que confirmar la eliminación pulsando en el botón _Eliminar juego_. La eliminación del juego supone la eliminación de todas sus partidas y resultados.
-
-Para **ocultar** un juego existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un juego oculto, pulse en el icono _Mostrar_ (ojo tachado).
-
-Para **editar** un juego existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear un nuevo juego](#nuevo-juego), que permite editar el título, la nota máxima, la visibilidad de los resultados y la descripción. Cuando finalice la edición, pulse en el botón _Guardar cambios_. Si el juego no tiene [partidas](#partidas), podrá además editar sus [preguntas](#preguntas). Si ya tiene partidas, la edición de preguntas permanecerá bloqueada hasta que se eliminen todas sus partidas.
 
 ## Partidas
 
