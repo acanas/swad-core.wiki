@@ -199,6 +199,8 @@ Gestión de titulaciones del centro seleccionado:
 * [información](CENTER.Information.es) sobre el centro seleccionado
 * listado y edición de [tipos de titulación](CENTER.DegreeTypes.es)
 * listado y edición de [titulaciones](CENTER.Degrees.es) del centro seleccionado
+* listado y edición de [edificios](CENTER.Buildings.es) del centro seleccionado
+* listado y edición de [salas](CENTER.Rooms.es) del centro seleccionado
 
 ## Titulación
 
