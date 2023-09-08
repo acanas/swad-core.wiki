@@ -8,7 +8,7 @@ Cada una de las filas del listado contiene las siguientes columnas:
 
 * **Nombre breve**: nombre del edificio.
 * **Nombre completo**: nombre del edificio.
-* **Ubicación**: ubicación del edificio.
+* **Ubicación**: ubicación del edificio (por ejemplo, la dirección, calle, barrio, etc.)
 
 # Editar edificios
 
