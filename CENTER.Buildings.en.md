@@ -8,7 +8,8 @@ Each of the rows in the list contains the following columns:
 
 * **Short name**: name of the building.
 * **Full name**: name of the building.
-* **Location**: location of the building.
+* **Location**: location of the building (for example, address, street, neighborhood, etc.)
+.
 
 # Edit buildings
 
