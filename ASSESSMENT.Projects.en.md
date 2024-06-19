@@ -13,11 +13,16 @@ In the upper left corner a _Show all data in a table_ icon is displayed, which a
 
 The _Show statistic_ icon in the upper left corner will take you to the statistics of the number of projects on the platform or in the desired scope.
 
-It is possible to **filter** the list of projects according to the following criteria:
-* Only the projects of which the **logged user** is a member / **All** projects.
-* Projects **preassigned** / Projects **not preassigned**.
-* **Hidden** projects (not visible by students) / **Visible** projects
-* Projects associated to **any department** / Projects associated to **a specific department** selectable from all of the current institution
+It is possible to **filter** the list of projects based on the following criteria:
+* **Users** members of the projects:
+   * **Identified user**: Only the projects for which you are a tutor, student or evaluator (icon with your photograph).
+   * **Selected users** from a list: Projects in which the users you choose from a list intervene as tutors, students or evaluators (_Search_ icon represented by a magnifying glass).
+   * **All projects** (icon representing multiple users).
+* **Assigned** projects / **Unassigned** projects.
+* **Hidden** projects (not visible to students) / **Visible** projects
+* **Defective** projects (a yellow triangle will appear in the sections with problems) / **Correct** projects
+* **Not reviewed** projects / **Correction-pending** projects / **Approved** projects
+* Projects associated to **any department** / Projects associated to **a specific department** selectable from all those of the current institution
 
 ## New project
 
