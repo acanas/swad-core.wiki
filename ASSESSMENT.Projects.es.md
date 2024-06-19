@@ -14,9 +14,14 @@ En la esquina superior izquierda se muestra un icono _Mostrar todos los datos en
 El botón _Mostrar estadística_ de la esquina superior izquierda le llevará a la estadística del número de proyectos en la plataforma o en el ámbito deseado.
 
 Es posible **filtrar** el listado de proyectos atendiendo a los siguientes criterios:
-* Sólo los proyectos de los que es miembro el **usuario identificado** / **Todos** los proyectos.
-* Proyectos **preasignados** / Proyectos **no preasignados**.
+* **Usuarios** miembros de los proyectos:
+   * **Usuario identificado**: Sólo los proyectos de los que usted es tutor/a, estudiante o evaluador/a (icono con su fotografía).
+   * **Usuarios seleccionados** de una lista: Proyectos en los que intervengan como tutores, estudiantes o evaluadores los usuarios que usted elija de una lista (icono _Buscar_ representado por una lupa).
+   * **Todos los proyectos** (icono que representa varios usuarios).
+* Proyectos **asignados** / Proyectos **no asignados**.
 * Proyectos **ocultos** (no visibles por los estudiantes) / Proyectos **visibles**
+* Proyectos **defectuosos** (aparecerá un triángulo amarillo en los apartados con problemas) / Proyectos **correctos**
+* Proyectos **sin revisar** / Proyectos **pendientes de subsanación** / Proyectos **aprobados**
 * Proyectos asociados a **cualquier departamento** / Proyectos asociados a **un departamento concreto** seleccionable entre todos los de la institución actual
 
 ## Nuevo proyecto
