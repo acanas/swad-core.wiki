@@ -70,3 +70,16 @@ To **remove members** from an existing project, click on one of the following ic
 * _Remove tutor_
 * _Remove student_
 * _Remove evaluator_
+
+## Exporting projects
+
+If a teacher of the course wants to create a **spreadsheet** with some selected projects, he/she can carry out the following steps:
+
+1. In **EVALUATION > Projects**, click the filter or _Search_ icon (magnifying glass).
+2. In the list of users that appears, if there are groups in the course, it is possible to [select one or more groups](USERS.Groups.en) and click on _Update users_.
+3. Mark the desired checkboxes to select users and at the end of the list of users click on the _View projects_ button. A list of the projects in which the selected users are involved will appear.
+4. In the upper left corner of the _Projects (final degree/master's theses, thesis...)_ box, click the _Show all projects in a table_ icon. A new tab will open with the selected projects.
+5. In the new tab, press Ctrl-A or right click > _Select all_.
+6. Press Ctrl-C or right click > _Copy_.
+7. Open the spreadsheet program and in a new sheet, press Ctrl-V or _Paste_.
+8. Edit the document by eliminating unnecessary columns, formatting the text, reordering the rows, etc. and save.
