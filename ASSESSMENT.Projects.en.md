@@ -30,7 +30,11 @@ To **create** a new project, you must click on the _New project_ icon (plus sign
 
 * **Title**. A title for the project.
 * **Department**. You can indicate a department where the project will be carried out.
-* **Preassigned?**. Whether or not the project is assigned to one or more students.
+* **Revision**. The teachers of the course can change the review status of each project and add comments. After editing the status or comments, you must press the _Save changes_ button. The date and time of the review will appear next to the status. The three review statuses a project can be in are:
+   * **Unreviewed** (default when creating a project)
+   * **Pending correction**
+   * **Approved**
+* **Assigned?**. Whether or not the project is assigned to one or more students.
 * **Number of students**. The number of students for whom the project is intended. By default 1.
 * **Proposal**. You have to choose between these three options:
      * _New project_: This is a new project (default option).
