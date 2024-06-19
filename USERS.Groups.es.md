@@ -4,7 +4,7 @@
 
 ## Seleccionar grupos
 
-Si la asignatura actual tiene grupos, en todas las opciones en las que se listan los estudiantes usted puede cambiar la selección de grupos y pulsar después en **Actualizar estudiantes** para actualizar la lista de estudiantes. Por omisión aparecen seleccionados los grupos a los que usted pertenece. Usted puede unirse a otros grupos en **USUARIOS > Grupos**. Cuando está seleccionando grupos, puede pulsar en **Todos los grupos** para seleccionar todos o no seleccionar ninguno (si hay alguno seleccionado).
+Si la asignatura actual tiene grupos, en todas las opciones en las que se listan usuarios usted puede cambiar la selección de grupos y pulsar después en **Actualizar usuarios** para actualizar la lista. Por omisión aparecen seleccionados los grupos a los que usted pertenece. Usted puede unirse a otros grupos en **USUARIOS > Grupos**. Cuando está seleccionando grupos, puede pulsar en **Todos los grupos** para seleccionar todos o no seleccionar ninguno (si hay alguno seleccionado).
 
 Las opciones en las que puede cambiar la selección de grupos son:
 * [EVALUACIÓN > Proyectos](ASSESSMENT.Projects.es) > Buscar
