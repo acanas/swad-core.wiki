@@ -30,7 +30,11 @@ Para **crear** un nuevo proyecto, pulse en el icono _Nuevo proyecto_ (signo más
 
 * **Título**. Un título para el proyecto.
 * **Departamento**. Puede indicar un departamento en el que se desarrollará el proyecto.
-* **¿Preasignado?**. Si el proyecto está o no asignado a uno o más estudiantes.
+* **Revisión**. Los profesores de la asignatura pueden cambiar el estado de revisión de cada proyecto y añadir comentarios. Tras editar el estado o los comentarios, hay que pulsar el botón _Guardar cambios_. Junto al estado aparecerá la fecha y hora de la revisión. Los tres estados de revisión en los que puede estar un proyecto son:
+   * **Sin revisar** (por omisión al crear un proyecto)
+   * **Pendiente de subsanación**
+   * **Aprobado**
+* **¿Asignado?**. Si el proyecto está o no asignado a uno o más estudiantes.
 * **Número de estudiantes**. El número de estudiantes para los que está pensado el proyecto. Por omisión 1.
 * **Propuesta**. Tiene que elegir entre estas tres opciones:
     * _Proyecto nuevo_: se trata de un proyecto propuesto por primera vez (opción por omisión).
