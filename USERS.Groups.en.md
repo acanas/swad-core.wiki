@@ -4,7 +4,7 @@
 
 ## Select groups
 
-If the current course has groups, in all the options where students are listed you can change the group selection and then click on **Update students** to update the list of students. By default the groups to which you belong are selected. You can join other groups in **USERS > Groups**. When selecting groups, you can click on **All groups** to activate all or deactivate all (if enabled).
+If the current course has groups, in all the options where users are listed you can change the group selection and then click on **Update users** to update the list. By default the groups to which you belong are selected. You can join other groups in **USERS > Groups**. When selecting groups, you can click on **All groups** to activate all or deactivate all (if enabled).
 
 The options where you can change the group selection are:
 * [ASSESSMENT > Projects](ASSESSMENT.Projects.en) > Search
