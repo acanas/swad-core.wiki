@@ -75,10 +75,10 @@ Para **eliminar miembros** de un proyecto existente, pulse en uno de los siguien
 
 Si un profesor de la asignatura desea crear una **hoja de cálculo** con algunos proyectos seleccionados puede llevar a cabo los siguientes pasos:
 
-1. En **EVALUACIÓN > Proyectos**, pulsar el filtro o icono _Buscar_ (lupa)
+1. En **EVALUACIÓN > Proyectos**, pulsar el filtro o icono _Buscar_ (lupa).
 2. En la lista de usuarios que aparece, en caso de existir grupos en la asignatura, es posible [seleccionar uno o varios grupos](USERS.Groups.es) y pulsar en _Actualizar usuarios_.
 3. Marcar los checkboxes deseados para seleccionar usuarios y al final del listado de usuarios pulsar en el botón _Ver proyectos_. Aparecerá un listado de los proyectos en los que intervengan los usuarios seleccionados.
-4. En la esquina superior izquierda del recuadro _Proyectos (trabajos fin de grado/máster, tesis…)_ pulsar el icono _Mostrar todos los proyectos en una tabla_. Se abrirá una nueva pestaña con los TFG seleccionados.
+4. En la esquina superior izquierda del recuadro _Proyectos (trabajos fin de grado/máster, tesis…)_ pulsar el icono _Mostrar todos los proyectos en una tabla_. Se abrirá una nueva pestaña con los proyectos seleccionados.
 5. En la nueva pestaña, pulsar Ctrl-A o botón derecho > _Seleccionar todo_.
 6. Pulsar Ctrl-C o botón derecho > _Copiar_.
 7. Abrir el programa de hojas de cálculo y en una nueva hoja, pulsar Ctrl-V o _Pegar_.
