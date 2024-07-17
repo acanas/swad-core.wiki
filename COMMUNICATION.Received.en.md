@@ -2,7 +2,7 @@
 
 # Messages received
 
-The **COMMUNICATION > Messages > Received** option lists the received messages (all or those that pass un [filter](#filter)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
+The **COMMUNICATION > Messages > Received** option lists the received messages (all or those that pass some [filters](#filters)) sorted from the most recent to the oldest and grouped into pages, with 10 messages per page.
 
 The following information is displayed in the header of each message:
 * Icon indicating the **status** of the message for you:
@@ -33,7 +33,7 @@ To view (expand) a message, click on its subject (title). When the message is ex
 
 To collapse an expanded message, click on its subject again.
 
-## Filter
+## Filters
 
 It is possible to filter the list of received messages by filling in one or more of the following fields:
 
@@ -46,4 +46,4 @@ It is possible to filter the list of received messages by filling in one or more
 * From: `<sender name>`
 * Message: `<part of message content>`
 
-To update the list of messages by applying the filter, click on **Update messages**.
+To update the list of messages by applying the filters, click on **Update messages**.
