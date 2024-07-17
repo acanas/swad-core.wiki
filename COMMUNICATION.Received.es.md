@@ -2,7 +2,7 @@
 
 # Mensajes recibidos
 
-La opción **COMUNICACIÓN > Mensajes > Recibidos** lista los mensajes recibidos (todos o aquellos que pasan un [filtro](#filtro)) ordenados desde el más reciente al más antiguo y agrupados en páginas, con 10 mensajes por página.
+La opción **COMUNICACIÓN > Mensajes > Recibidos** lista los mensajes recibidos (todos o aquellos que pasan ciertos [filtros](#filtros)) ordenados desde el más reciente al más antiguo y agrupados en páginas, con 10 mensajes por página.
 
 En la cabecera de cada mensaje se muestra la siguiente información:
 * Un icono que indica el **estado** del mensaje para usted:
@@ -33,7 +33,7 @@ Para ver (expandir) un mensaje, pulse en su asunto (título). Cuando el mensaje 
 
 Para contraer un mensaje expandido, pulse de nuevo sobre el asunto.
 
-## Filtro
+## Filtros
 
 Es posible filtrar la lista de mensaje recibidos rellenando uno o más de los siguientes campos:
 
@@ -46,4 +46,4 @@ Es posible filtrar la lista de mensaje recibidos rellenando uno o más de los si
 * Desde: `<nombre del remitente>`
 * Mensaje: `<parte del contenido del mensaje>`
 
-Para actualizar la lista de mensajes aplicando el filtro, pulse en **Actualizar mensajes**.
+Para actualizar la lista de mensajes aplicando los filtros, pulse en **Actualizar mensajes**.
