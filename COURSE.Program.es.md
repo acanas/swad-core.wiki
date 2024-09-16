@@ -11,10 +11,10 @@ Si es profesor de la asignatura puede editar el programa pulsando en el icono _E
 * _Eliminar_ (papelera roja) para eliminar el ítem. La plataforma solicitará su confirmación.
 * _Ocultar_/_Mostrar_ (ojo verde/ojo rojo tachado) para ocultar/mostrar el ítem a los estudiantes.
 * _Editar_ (lápiz) para editar el título, el rango de fechas y la descripción.
-* _Subir_ (flecha arriba) para mover el ítem hacia arriba manteniendo su nivel de anidamiento.
-* _Bajar_ (flecha abajo) para mover el ítem hacia arriba manteniendo su nivel de anidamiento.
-* _Subir nivel_ (flecha izquierda) para pasar el ítem a un nivel de sangrado superior.
-* _Bajar nivel_ o _Sangrar_ (flecha derecha) para sangrar el ítem.
+* _Subir_ (flecha arriba ↑) para mover el ítem hacia arriba manteniendo su nivel de anidamiento.
+* _Bajar_ (flecha abajo ↓) para mover el ítem hacia arriba manteniendo su nivel de anidamiento.
+* _Subir nivel_ (flecha izquierda ←) para pasar el ítem a un nivel de sangrado superior.
+* _Bajar nivel_ o _Sangrar_ (flecha derecha →) para sangrar el ítem.
 
 ## Recursos
 
