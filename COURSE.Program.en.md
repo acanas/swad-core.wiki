@@ -11,10 +11,10 @@ If you are a teacher of the course, you can edit the program by clicking on the 
 * _Delete_ (red trash can) to delete the item. The platform will request your confirmation.
 * _Hide_/_Show_ (green eye/red eye crossed out) to hide/show the item to students.
 * _Edit_ (pencil) to edit the title, date range, and description.
-* _Up_ (up arrow) to move the item up while maintaining its nesting level.
-* _Down_ (down arrow) to move the item up while maintaining its nesting level.
-* _Level Up_ (left arrow) to unindent the item.
-* _Level Down_ (right arrow) to indent the item.
+* _Up_ (up arrow ↑) to move the item up while maintaining its nesting level.
+* _Down_ (down arrow ↓) to move the item up while maintaining its nesting level.
+* _Level Up_ (left arrow ←) to unindent the item.
+* _Level Down_ (right arrow →) to indent the item.
 
 ## Resources
 
