@@ -38,8 +38,8 @@ In edit mode you can click the _Edit_ (pencil) icon in the upper left corner of 
 * _Delete_ (red trash can) to delete the resource. The platform will request your confirmation.
 * _Hide_/_Show_ (green eye/red eye crossed out) to hide/show the resource to students.
 * _Edit_ (pencil) to edit the link to the resource.
-* _Up_ (up arrow) to move the resource up.
-* _Down_ (down arrow) to move the resource down.
+* _Up_ (up arrow ↑) to move the resource up.
+* _Down_ (down arrow ↓) to move the resource down.
 
 ### Resource clipboard
 
