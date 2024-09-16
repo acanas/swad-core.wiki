@@ -37,8 +37,8 @@ En el modo de edición puede pulsar en el icono _Editar_ (lápiz) de la esquina 
 * _Eliminar_ (papelera roja) para eliminar el recurso. La plataforma solicitará su confirmación.
 * _Ocultar_/_Mostrar_ (ojo verde/ojo rojo tachado) para ocultar/mostrar el recurso a los estudiantes.
 * _Editar_ (lápiz) para editar el enlace al recurso.
-* _Subir_ (flecha arriba) para mover el recurso hacia arriba.
-* _Bajar_ (flecha abajo) para mover el recurso hacia abajo.
+* _Subir_ (flecha arriba ↑) para mover el recurso hacia arriba.
+* _Bajar_ (flecha abajo ↓) para mover el recurso hacia abajo.
 
 Para añadir un enlace a un recurso es necesario que **primero vaya a la sección de la plataforma donde se encuentre dicho recurso, lo seleccione, y pulse en el icono _Enlace_ (cadena)**. El enlace al recurso se añadirá a un portapapeles. Puede repetir esta acción con varios recursos a modo de carrito de la compra antes de enlazar desde el programa los recursos añadidos al portapapeles.
 
