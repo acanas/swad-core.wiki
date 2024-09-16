@@ -32,7 +32,7 @@ Bajo la descripción de cada ítem aparece un recuadro con una **lista de recurs
 * Una **encuesta** ([ANÁLISIS > Encuestas](ANALYTICS.Surveys.es))
 
 ### Edición de recursos 
-En el modo de edición puede pulsar en el icono _Editar_ (lápiz) de la esquina superior izquierda de dicho recuadro de recursos para editarlos. Junto a cada recurso del ítem aparecerán los siguientes iconos que permiten su edición:
+En el modo de edición puede pulsar en el icono _Editar_ (lápiz) de la esquina superior izquierda del recuadro de recursos para editarlos. Junto a cada recurso del ítem aparecerán los siguientes iconos que permiten su edición:
 
 * _Eliminar_ (papelera roja) para eliminar el recurso. La plataforma solicitará su confirmación.
 * _Ocultar_/_Mostrar_ (ojo verde/ojo rojo tachado) para ocultar/mostrar el recurso a los estudiantes.
