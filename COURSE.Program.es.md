@@ -32,7 +32,7 @@ Bajo la descripción de cada ítem aparece un recuadro con una **lista de recurs
 * Una **actividad** o todas las actividades ([EVALUACIÓN > Actividades](ASSESSMENT.Assignments.es))
 * Un **proyecto** o todos los proyectos ([EVALUACIÓN > Proyectos](ASSESSMENT.Projects.es))
 * Una **convocatoria de examen** o todas las convocatorias ([EVALUACIÓN > Convocatorias](ASSESSMENT.Calls_for_exams.es))
-* **Test** de autoevaluación de un descriptor concreto o de cualquier descriptor ([EVALUACIÓN > Test](ASSESSMENT.Test.es))
+* **Test** de autoevaluación de un descriptor concreto o de cualquier descriptor ([EVALUACIÓN > Test](ASSESSMENT.Tests.es))
 * Un **examen** o todos los exámenes ([EVALUACIÓN > Exámenes](ASSESSMENT.Exams.es))
 * Un **juego** o todos los juegos ([EVALUACIÓN > Juegos](ASSESSMENT.Games.es))
 * Una **rúbrica** ([EVALUACIÓN > Rúbricas](ASSESSMENT.Rubrics.es))
