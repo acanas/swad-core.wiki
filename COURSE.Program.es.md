@@ -20,16 +20,29 @@ Si es profesor de la asignatura puede editar el programa pulsando en el icono _E
 
 Bajo la descripción de cada ítem aparece un recuadro con una **lista de recursos** asociados a él. Cada recurso consta de un **título** y un **enlace**. El enlace puede apuntar a:
 
-* Una **actividad** ([EVALUACIÓN > Actividades](ASSESSMENT.Assignments.es))
-* Una **convocatoria de examen** ([EVALUACIÓN > Convocatorias](ASSESSMENT.Calls_for_exams.es))
-* Un **examen** ([EVALUACIÓN > Exámenes](ASSESSMENT.Exams.es))
-* Un **juego** ([EVALUACIÓN > Juegos](ASSESSMENT.Games.es))
+* **Información** de la asignatura ([ASIGNATURA > Información](COURSE.Information.es))
+* **Guía docente** de la asignatura ([ASIGNATURA > Guía](COURSE.Guide.es))
+* **Temario de teoría** de la asignatura ([ASIGNATURA > Temario](COURSE.Syllabus.es))
+* **Temario de prácticas** de la asignatura ([ASIGNATURA > Temario](COURSE.Syllabus.es))
+* **Bibliografía** de la asignatura ([ASIGNATURA > Bibliografía](COURSE.Bibliography.es))
+* **FAQ (preguntas frecuentemente formuladas)** sobre la asignatura ([ASIGNATURA > FAQ](COURSE.FAQ.es))
+* **Enlaces** de la asignatura ([ASIGNATURA > Enlaces](COURSE.Links.es))
+* **Información sobre el sistema de evaluación** de la asignatura ([ASIGNATURA > Evaluación](COURSE.Assessment.es))
+* **Horario** de clases ([ASIGNATURA > Horario](COURSE.Timetable.es))
+* Una **actividad** o todas las actividades ([EVALUACIÓN > Actividades](ASSESSMENT.Assignments.es))
+* Un **proyecto** o todos los proyectos ([EVALUACIÓN > Proyectos](ASSESSMENT.Projects.es))
+* Una **convocatoria de examen** o todas las convocatorias ([EVALUACIÓN > Convocatorias](ASSESSMENT.Calls_for_exams.es))
+* **Test** de autoevaluación de un descriptor concreto o de cualquier descriptor ([EVALUACIÓN > Test](ASSESSMENT.Test.es))
+* Un **examen** o todos los exámenes ([EVALUACIÓN > Exámenes](ASSESSMENT.Exams.es))
+* Un **juego** o todos los juegos ([EVALUACIÓN > Juegos](ASSESSMENT.Games.es))
 * Una **rúbrica** ([EVALUACIÓN > Rúbricas](ASSESSMENT.Rubrics.es))
-* Un **documento** de la asignatura ([ARCHIVOS > Documentos](FILES.Documents.es))
-* Un archivo de **calificaciones** ([ARCHIVOS > Calificaciones](FILES.Marks.es))
-* Un evento de **control de asistencia** ([USUARIOS > Asistencia](USERS.Attendance.es))
-* Una **hebra del foro** de usuarios de la asignatura ([COMUNICACIÓN > Foros](COMMUNICATION.Forums.es))
-* Una **encuesta** ([ANÁLISIS > Encuestas](ANALYTICS.Surveys.es))
+* Un **documento** o todos los documentos de la asignatura ([ARCHIVOS > Documentos](FILES.Documents.es))
+* Un archivo de **calificaciones** o todos los archivos ([ARCHIVOS > Calificaciones](FILES.Marks.es))
+* Los **grupos** de un tipo concreto o de cualquier tipo ([USUARIOS > Grupos](USERS.Groups.es))
+* Un **profesor** o todos los profesores ([USUARIOS > Profesores](USERS.Teachers.es))
+* Un evento de **control de asistencia** o todos los eventos ([USUARIOS > Asistencia](USERS.Attendance.es))
+* Una **hebra del foro** de usuarios de la asignatura o el foro completo ([COMUNICACIÓN > Foros](COMMUNICATION.Forums.es))
+* Una **encuesta** o todas las encuestas ([ANÁLISIS > Encuestas](ANALYTICS.Surveys.es))
 
 ### Edición de recursos 
 En el modo de edición puede pulsar en el icono _Editar_ (lápiz) de la esquina superior izquierda del recuadro de recursos para editarlos. Junto a cada recurso del ítem aparecerán los siguientes iconos que permiten su edición:
