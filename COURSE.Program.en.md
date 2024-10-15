@@ -20,16 +20,29 @@ If you are a teacher of the course, you can edit the program by clicking on the 
 
 Under the description of each item there is a box with the list of associated resources. Each resource consists of a **title** and a **link**. The link can point to:
 
-* An **assignments** ([ASSESSMENT > Assignments](ASSESSMENT.Assignments.en))
-* An **exam call** ([ASSESSMENT > Calls](ASSESSMENT.Calls_for_exams.en))
-* An **exam** ([ASSESSMENT > Exams](ASSESSMENT.Exams.en))
-* A **game** ([ASSESSMENT > Games](ASSESSMENT.Games.en))
+* **Information** about the course ([COURSE > Information](COURSE.Information.en))
+* **Teaching guide** about the course ([COURSE > Guide](COURSE.Guide.en))
+* **Theory syllabus** about the course ([COURSE > Syllabus](COURSE.Syllabus.en))
+* **Practical syllabus** about the course ([COURSE > Syllabus](COURSE.Syllabus.en))
+* **Bibliography** about the course ([COURSE > Bibliography](COURSE.Bibliography.en))
+* **FAQ (frequently asked questions)** about the course ([COURSE > FAQ](COURSE.FAQ.en))
+* **Links** about the course ([COURSE > Links](COURSE.Links.en))
+* Information about the **assessment** system for the course ([COURSE > Assessment](COURSE.Assessment.en))
+* Class **timetable** ([COURSE > Timetable](COURSE.Timetable.en))
+* An **assignment** or all assignments ([ASSESSMENT > Assignments](ASSESSMENT.Assignments.en))
+* A **project** or all projects ([ASSESSMENT > Projects](ASSESSMENT.Projects.en))
+* A **call for exam** or all calls ([ASSESSMENT > Calls](ASSESSMENT.Calls_for_exams.en))
+* Self-assessment **test** for a specific tag or any tag ([ASSESSMENT > Tests](ASSESSMENT.Tests.en))
+* An **exam** or all exams ([ASSESSMENT > Exams](ASSESSMENT.Exams.en))
+* A **game** or all games ([ASSESSMENT > Games](ASSESSMENT.Games.en))
 * A **rubric** ([ASSESSMENT > Rubrics](ASSESSMENT.Rubrics.en))
-* A **document** of the subject ([FILES > Documents](FILES.Documents.en))
-* A file of **marks/grades** ([FILES > Marks](FILES.Marks.en))
-* An **attendance control** event ([USERS > Attendance](USERS.Attendance.en))
-* A **thread of the forum** of users of the subject ([COMMUNICATION > Forums](COMMUNICATION.Forums.en))
-* A **survey** ([ANALYTICS > Surveys](ANALYTICS.Surveys.en))
+* A **document** or all documents of the course ([FILES > Documents](FILES.Documents.en))
+* A **grade file** or all files ([FILES > Marks](FILES.Marks.en))
+* The **groups** of a specific type or of any type ([USERS > Groups](USERS.Groups.en))
+* A **teacher** or all teachers ([USERS > Teachers](USERS.Teachers.en))
+* An **attendance control event** or all events ([USERS > Attendance][USERS.Attendance.en])
+* A **thread of the forum** of users of the course or the entire forum ([COMMUNICATION > Forums](COMMUNICATION.Forums.en))
+* A **survey** or all surveys ([ANALYTICS > Surveys](ANALYTICS.Surveys.en))
 
 ### Resource edition
 
