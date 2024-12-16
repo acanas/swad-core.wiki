@@ -42,7 +42,7 @@ Para **editar** una encuesta existente, pulse en el icono _Editar_. Aparecerá u
 
 ## Preguntas
 
-Para **añadir preguntas** a la encuesta, pulse en su título para mostrarla completamente. Después pulse en el icono _Nueva pregunta_ (signo más) en la esquina superior izquierda del recuadro _Preguntas_ o en el botón _Nueva pregunta_. Aparecerá un formulario con los siguientes campos:
+Para **añadir preguntas** a la encuesta, pulse en su título para mostrarla completamente. Después pulse en el icono _Nueva pregunta_ (signo más) en la esquina superior izquierda del recuadro _Preguntas_. Aparecerá un formulario con los siguientes campos:
 
 * **Enunciado**. Enunciado de la pregunta.
 * **Tipo**:
