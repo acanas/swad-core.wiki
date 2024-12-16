@@ -8,7 +8,7 @@ Si hay una asignatura seleccionada, puede escoger entre listar las encuestas de 
 
 ## Nueva encuesta
 
-Para **crear** una nueva encuesta, pulse en el icono _Nueva encuesta_ (signo más) de la esquina superior izquierda del recuadro o en el botón _Nueva encuesta_. Se mostrará un formulario con los siguientes campos:
+Para **crear** una nueva encuesta, pulse en el icono _Nueva encuesta_ (signo más) de la esquina superior izquierda del recuadro. Se mostrará un formulario con los siguientes campos:
 
 * **Ámbito**. Usuarios que pueden ver la encuesta.
     * _Plataforma_. Cualquier usuario
