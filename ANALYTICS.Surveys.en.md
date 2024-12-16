@@ -42,7 +42,7 @@ To **edit** an existing survey, click on the _Edit_ icon. A form identical to th
 
 ## Questions
 
-To **add questions** to the survey, you must click on the survey title to view the survey. Then you must click on the _New question_ icon (plus sign) at the top left of the box _Questions_ or the button _New question_. A form appears with the following fields:
+To **add questions** to the survey, you must click on the survey title to view the survey. Then you must click on the _New question_ icon (plus sign) at the top left of the box _Questions_. A form appears with the following fields:
 
 * **Stem**. Wording of the question.
 * **Type**:
