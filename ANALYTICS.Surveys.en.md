@@ -8,7 +8,7 @@ If you are inside a course, you can choose to list either the surveys for the [g
 
 ## New survey
 
-To **create** a new survey, you must click on the _New survey_ icon (plus sign) at the top left of the box or the button _New survey_. A form appears with the following fields:
+To **create** a new survey, you must click on the _New survey_ icon (plus sign) at the top left of the box. A form appears with the following fields:
 
 * **Scope**. Users who will see the survey.
     * _System_. Any user
