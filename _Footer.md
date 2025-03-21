@@ -1,1 +1,1 @@
-CC BY-SA [Antonio Cañas Vargas](https://openswad.org/es?usr=@acanas), [OpenSWAD Association](https://openswad.org/association/), 1999-2024
+CC BY-SA [Antonio Cañas Vargas](https://openswad.org/es?usr=@acanas), [OpenSWAD Association](https://openswad.org/association/), 1999-2025
