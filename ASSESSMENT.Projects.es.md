@@ -75,6 +75,8 @@ Cuando se pulsa en el título de un proyecto o en el icono _Archivos_ (carpeta) 
 * _Documentos del proyecto_. Visible y editable por cualquier miembro del proyecto: tutores, estudiantes y evaluadores. En esta zona los estudiantes podrían, por ejemplo, subir la memoria y la presentación del proyecto.
 * _Evaluación del proyecto_. Visible y editable por tutores y evaluadores, no por estudiantes. En esta zona de archivos los tutores podrían, por ejemplo, subir su informe sobre el proyecto y los evaluadores (tribunal) la calificación.
 
+Los archivos son editables pulsando en la carpeta amarilla con un símbolo + verde.
+
 ## Exportar proyectos
 
 Si un profesor de la asignatura desea crear una **hoja de cálculo** con algunos proyectos seleccionados puede llevar a cabo los siguientes pasos:
