@@ -55,9 +55,7 @@ Para **ocultar** un proyecto existente, pulse en el icono _Ocultar_ (ojo). Para 
 
 Para **editar** un proyecto existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al usado para [crear un nuevo proyecto](#nuevo-proyecto). Cuando finalice la edición, pulse en el botón _Guardar_.
 
-Para **ver o editar los archivos** de un proyecto existente, pulse en el título del proyecto o en el icono _Archivos_ (carpeta). Se mostrará únicamente el proyecto seleccionado con dos zonas de archivos:
-* _Documentos del proyecto_. Visible y editable por cualquier miembro del proyecto: tutores, estudiantes y evaluadores. En esta zona los estudiantes podrían, por ejemplo, subir la memoria y la presentación del proyecto.
-* _Evaluación del proyecto_. Visible y editable por tutores y evaluadores, no por estudiantes. En esta zona de archivos los tutores podrían, por ejemplo, subir su informe sobre el proyecto y los evaluadores (tribunal) la calificación.
+Para **ver o editar los archivos** de un proyecto existente, pulse en el título del proyecto o en el icono _Archivos_ (carpeta). Se mostrará únicamente el proyecto seleccionado con dos [zonas de archivos](#Archivos-de-un-proyecto).
 
 Para **imprimir** un proyecto existente, pulse en el icono _Imprimir_ (impresora).
 
@@ -70,6 +68,12 @@ Para **eliminar miembros** de un proyecto existente, pulse en uno de los siguien
 * _Eliminar tutor_
 * _Eliminar estudiante_
 * _Eliminar evaluador_
+
+## Archivos de un proyecto
+
+Cuando se pulsa en el título de un proyecto o en el icono _Archivos_ (carpeta) junto al proyecto, se muestra el proyecto seleccionado con dos zonas de archivos:
+* _Documentos del proyecto_. Visible y editable por cualquier miembro del proyecto: tutores, estudiantes y evaluadores. En esta zona los estudiantes podrían, por ejemplo, subir la memoria y la presentación del proyecto.
+* _Evaluación del proyecto_. Visible y editable por tutores y evaluadores, no por estudiantes. En esta zona de archivos los tutores podrían, por ejemplo, subir su informe sobre el proyecto y los evaluadores (tribunal) la calificación.
 
 ## Exportar proyectos
 
