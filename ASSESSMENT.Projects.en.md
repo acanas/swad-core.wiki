@@ -71,7 +71,7 @@ To **remove members** from an existing project, click on one of the following ic
 
 ## Project files
 
-To **view or edit the files** in an existing project, click the project title or the _Files_ icon (folder). Only the selected project will be displayed, with two file zones:
+When you click on a project title or the _Files_ icon (folder) next to the project, the selected project is displayed with two file areas:
 * _Project documents_. Visible and editable by any member of the project: tutors, students and evaluators. In this file area students could, for example, upload the memory and presentation of the project.
 * _Project assessment_. Visible and editable by tutors and evaluators, not by students. In this file area the tutors could, for example, upload their report on the project and the evaluators their rating.
 
