@@ -25,7 +25,7 @@ Cuando rellene estos campos, pulse el botón _Crear examen_. Se mostrará un men
 
 Es posible eliminar, ocultar/mostrar o editar cada uno de los exámenes de la asignatura.
 
-Para **eliminar** un examen existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente el examen tendrá que confirmar la eliminación pulsando en el botón _Eliminar examen_. La eliminación del examen supone la eliminación de todos sus conjuntos de preguntas, sesiones y resultados.
+Para **eliminar** un examen existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente el examen tendrá que confirmar la eliminación pulsando en el botón _Eliminar_. La eliminación del examen supone la eliminación de todos sus conjuntos de preguntas, sesiones y resultados.
 
 Para **ocultar** un examen existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** un examen oculto, pulse en el icono _Mostrar_ (ojo tachado).
 
@@ -63,9 +63,28 @@ Una vez creado un examen, se pueden celebrar varias sesiones del mismo, por ejem
 
 ### Nueva sesión
 
-Para **crear una nueva sesión**, el profesor (o profesor no editor) tiene que ir al examen pulsando sobre su titulo. Aparece un recuadro _Sesiones_, y hay que pulsar en el icono _Nueva sesión_ (signo más) en la esquina superior izquierda, o en el botón _Nueva sesión_. Aparece un formulario para dar un nombre a la sesión, que se mostrará posteriormente como título en la pantalla del examen mostrada al estudiante. El profesor también puede seleccionar el rango de horas en el que estará abierta la sesión para que el estudiante conteste el examen, y si esa sesion está abierta a la participación de cualquier estudiante de la asignatura o sólo a los estudiantes que pertenezcan a ciertos [grupos](USERS.Groups.es). Por último, tendrá que pulsar en el botón _Crear sesión_.
+Para **crear una nueva sesión**, el profesor (o profesor no editor) tiene que ir al examen pulsando sobre su titulo. Aparece un recuadro _Sesiones_, y hay que pulsar en el icono _Nueva sesión_ (signo más) en la esquina superior izquierda, o en el botón _Nueva sesión_.  Aparecerá un formulario con los siguientes campos:
+* **Título**. Un título para la sesión, que es el que se mostrará al estudiante en el encabezado del examen.
+* **Modalidad** (puede editarse mientras no se haya creado ninguna hoja de examen por parte de los profesores o los estudiantes):
+    * _Online_. Para que los estudiantes contesten las hojas de examen directamente en la plataforma. 
+    * _En papel_ Para que los profesores impriman las hojas de examen en papel, las entreguen a los estudiantes, y opcionalmente copien las respuestas de los estudiantes a la plataforma.
+* **Inicio** y **Final**. Rango de horas en el que estará abierta la sesión, en caso de ser online, para que el estudiante conteste.
+* **Grupos**. Si la sesión está abierta a la participación de cualquier estudiante de la asignatura o sólo a los estudiantes que pertenezcan a ciertos [grupos](USERS.Groups.es). 
+* **Columnas**. Número de columnas en las preguntas y respuestas de las hojas de examen, entre 1 y 4.
 
-Un profesor no editor puede crear sesiones, pero no exámenes. Y sólo puede eliminar o editar las partidas que ha creado.
+Por último, el profesor tendrá que pulsar en el botón _Crear_.
+
+## Editar sesión
+
+Es posible eliminar, ocultar/mostrar o editar cada una de las sesiones de un examen.
+
+Para **eliminar** una sesión existente, pulse en el icono _Eliminar_ (papelera roja). Para eliminar efectivamente la sesión tendrá que confirmar la eliminación pulsando en el botón _Eliminar_. La eliminación de la sesión supone la eliminación de todos sus resultados.
+
+Para **ocultar** una sesión existente, pulse en el icono _Ocultar_ (ojo). Para **mostrar** una sesión oculta, pulse en el icono _Mostrar_ (ojo tachado).
+
+Para **editar** una sesión existente, pulse en el icono _Editar_ (lápiz). Aparecerá un formulario idéntico al mostrado para [crear una nueva sesión](#nueva-sesión), que permite editar el título, la modalidad (sólo si la sesión aún no tiene hojas de examen), el rengo de horas, los grupos y las columnas. Cuando finalice la edición, pulse en el botón _Guardar cambios_.
+
+Un profesor no editor puede crear sesiones, pero no exámenes. Y sólo podrá eliminar o editar las sesiones que haya creado.
 
 ## Responder examen
 
