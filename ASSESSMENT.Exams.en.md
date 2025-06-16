@@ -74,7 +74,7 @@ To **create a new session**, the teacher (or non-editor teacher) must go to the 
 
 Finally, the teacher will need to click the _Create_ button.
 
-## Edit Session
+## Edit session
 
 It is possible to remove, hide/show, or edit each session of an exam.
 
