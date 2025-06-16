@@ -5,6 +5,7 @@
 Cada estudiante, profesor no editor o profesor tiene una zona de almacenamiento privado temporal o disco personal virtual en **ARCHIVOS > Maletín**. Los invitados no pueden escribir en el maletín.
 
 Dependiendo de su [rol](PROFILE.Session.es#rol), usted podrá copiar-pegar a/desde:
+* [EVALUACIÓN > Proyectos](ASSESSMENT.Projects.es#archivos-de-un-proyecto) (archivos de un proyecto)
 * [ARCHIVOS > Documentos](FILES.Documents.es) (institución)
 * [ARCHIVOS > Compartidos](FILES.Shared.es) (institución)
 * [ARCHIVOS > Documentos](FILES.Documents.es) (centro)
