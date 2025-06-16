@@ -6,7 +6,7 @@ The **ASSESSMENT > Exams** option allows face-to-face or remote exams. In one co
 
 ## New exam
 
-To **create** a new exam and add it to the list of existing exams, click on the _New exam_ icon (plus sign) in the upper left corner of the box where the exams are listed, or on the _New exam_ button at the bottom of that box. A form will appear with the following fields:
+To **create** a new exam and add it to the list of existing exams, click on the _New exam_ icon (plus sign) in the upper left corner of the box where the exams are listed. A form will appear with the following fields:
 * **Title**. A title for the exam (for example _Final exam_).
 * **Maximum grade**. A positive real number (for example _10.0_). The score obtained in a session of this exam will be scaled in such a way that the maximum score (which coincides with the number of questions) will correspond to this maximum grade.
 * **Visibility of results**. The amount of information offered to students in the results of exam sessions can be set selectively, by activating/deactivating each of the following check boxes:
@@ -59,13 +59,32 @@ The content of each question is copied to the set of questions and even if it is
 
 ## Sessions
 
-Once an exam has been created, several sessions can be held, for example one in each [group](USERS.Groups.es) of the course.
+Once an exam has been created, multiple sessions can be held, for example, one for each [group](USERS.Groups.es) in the course.
 
 ### New session
 
-To **create a new session**, the teacher (or non-editing teacher) has to go to the exam by clicking on its title. A _Sessions_ box appears, and you have to click on the _New session_ icon (plus sign) in the upper left corner, or on the _New session_ button. A form appears to give a name to the session, which will be shown later as a title on the session screen shown to the student. The teacher can also select the range of hours in which the session will be open for the student to answer the exam, and if that session is open to the participation of any student in the course or only to students belonging to certain [groups](USERS.Groups.en). Finally, you will have to click on the _Create session_ button.
+To **create a new session**, the teacher (or non-editor teacher) must go to the exam by clicking on its title. A _Sessions_ box will appear, and the teacher must click on the _New session_ icon (plus sign) in the upper left corner. A form will appear with the following fields:
+* **Title**. A title for the session, which will be displayed to the student in the exam header.
+* **Modality** (can be edited as long as no exam sheet has been created by teachers or students):
+    * _Online_. For students to answer exam sheets directly on the platform.
+    * _Paper-based_ For teachers to print paper exam sheets, distribute them to students, and optionally copy student answers to the platform.
+* **Start** and **End**. Time range during which the session will be open, if online, for students to answer.
+* **Groups**. Whether the session is open to any student in the course or only to students belonging to certain [groups](USERS.Groups.es).
+* **Columns**. Number of columns in the exam sheets, between 1 and 4.
 
-A non-editing teacher can create sessions, but not exams. And he/she can only delete or edit the sessions he/she had created.
+Finally, the teacher will need to click the _Create_ button.
+
+## Edit Session
+
+It is possible to remove, hide/show, or edit each session of an exam.
+
+To **remove** an existing session, click the _Remove_ icon (red trash can). You will be asked for confirmation. Removing a session deletes all of its results.
+
+To **hide** an existing session, click the _Hide_ icon (eye). To **show** a hidden session, click the _Show_ icon (strikethrough eye).
+
+To **edit** an existing session, click the _Edit_ icon (pencil). A form identical to the one shown for [creating a new session](#new-session) will appear, allowing you to edit the title, modality (only if the session doesn't yet have exam sheets), time range, groups, and columns. When you're finished editing, click the _Save changes_ button.
+
+A non-editing teacher can create sessions, but not exams. They can only remove or edit sessions they have created.
 
 ## Answer exam
 
