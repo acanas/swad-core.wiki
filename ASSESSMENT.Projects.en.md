@@ -75,6 +75,8 @@ When you click on a project title or the _Files_ icon (folder) next to the proje
 * _Project documents_. Visible and editable by any member of the project: tutors, students and evaluators. In this file area students could, for example, upload the memory and presentation of the project.
 * _Project assessment_. Visible and editable by tutors and evaluators, not by students. In this file area the tutors could, for example, upload their report on the project and the evaluators their rating.
 
+Files are editable by clicking on the yellow folder with a green + symbol.
+
 ## Exporting projects
 
 If a teacher of the course wants to create a **spreadsheet** with some selected projects, he/she can carry out the following steps:
