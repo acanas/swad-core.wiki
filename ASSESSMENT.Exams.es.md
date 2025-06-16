@@ -6,7 +6,7 @@ La opción **EVALUACIÓN > Exámenes** permite realizar exámenes presenciales o
 
 ## Nuevo examen
 
-Para **crear** un nuevo examen y añadirlo a la lista de exámenes existentes pulse en el icono _Nuevo examen_ (signo más) en la esquina superior izquierda del recuadro donde se listan los exámenes o en el botón _Nuevo examen_ en la parte inferior de dicho recuadro. Aparecerá un formulario con los siguientes campos:
+Para **crear** un nuevo examen y añadirlo a la lista de exámenes existentes pulse en el icono _Nuevo examen_ (signo más) en la esquina superior izquierda del recuadro donde se listan los exámenes. Aparecerá un formulario con los siguientes campos:
 * **Título**. Un título para el examen (por ejemplo _Examen final_).
 * **Nota máxima**. Un número real positivo (por ejemplo _10,0_). La puntuación obtenida en una sesión de este examen se escalará de tal modo que a la máxima puntuación (que coincide con el número de preguntas) le corresponderá esta nota máxima.
 * **Visibilidad de resultados**. La cantidad de información ofrecida a los estudiantes en los resultados de las sesiones del examen se puede configurar selectivamente, activando/desactivando cada una de las siguientes casillas:
@@ -63,14 +63,14 @@ Una vez creado un examen, se pueden celebrar varias sesiones del mismo, por ejem
 
 ### Nueva sesión
 
-Para **crear una nueva sesión**, el profesor (o profesor no editor) tiene que ir al examen pulsando sobre su titulo. Aparece un recuadro _Sesiones_, y hay que pulsar en el icono _Nueva sesión_ (signo más) en la esquina superior izquierda, o en el botón _Nueva sesión_.  Aparecerá un formulario con los siguientes campos:
+Para **crear una nueva sesión**, el profesor (o profesor no editor) tiene que ir al examen pulsando sobre su titulo. Aparece un recuadro _Sesiones_, y hay que pulsar en el icono _Nueva sesión_ (signo más) en la esquina superior izquierda. Aparecerá un formulario con los siguientes campos:
 * **Título**. Un título para la sesión, que es el que se mostrará al estudiante en el encabezado del examen.
 * **Modalidad** (puede editarse mientras no se haya creado ninguna hoja de examen por parte de los profesores o los estudiantes):
     * _Online_. Para que los estudiantes contesten las hojas de examen directamente en la plataforma. 
     * _En papel_ Para que los profesores impriman las hojas de examen en papel, las entreguen a los estudiantes, y opcionalmente copien las respuestas de los estudiantes a la plataforma.
 * **Inicio** y **Final**. Rango de horas en el que estará abierta la sesión, en caso de ser online, para que el estudiante conteste.
 * **Grupos**. Si la sesión está abierta a la participación de cualquier estudiante de la asignatura o sólo a los estudiantes que pertenezcan a ciertos [grupos](USERS.Groups.es). 
-* **Columnas**. Número de columnas en las preguntas y respuestas de las hojas de examen, entre 1 y 4.
+* **Columnas**. Número de columnas en las hojas de examen, entre 1 y 4.
 
 Por último, el profesor tendrá que pulsar en el botón _Crear_.
 
