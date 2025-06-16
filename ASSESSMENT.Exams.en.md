@@ -67,7 +67,7 @@ To **create a new session**, the teacher (or non-editor teacher) must go to the 
 * **Title**. A title for the session, which will be displayed to the student in the exam header.
 * **Modality** (can be edited as long as no exam sheet has been created by teachers or students):
     * _Online_. For students to answer exam sheets directly on the platform.
-    * _Paper-based_ For teachers to print paper exam sheets, distribute them to students, and optionally copy student answers to the platform.
+    * _Paper-based_. For teachers to print paper exam sheets, distribute them to students, and optionally copy student answers to the platform.
 * **Start** and **End**. Time range during which the session will be open, if online, for students to answer.
 * **Groups**. Whether the session is open to any student in the course or only to students belonging to certain [groups](USERS.Groups.es).
 * **Columns**. Number of columns in the exam sheets, between 1 and 4.
