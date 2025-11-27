@@ -74,7 +74,7 @@ To **create a new session**, the teacher (or non-editor teacher) must go to the 
 
 Finally, the teacher will need to click the _Create_ button.
 
-## Edit session
+### Edit session
 
 It is possible to remove, hide/show, or edit each session of an exam.
 
@@ -85,6 +85,19 @@ To **hide** an existing session, click the _Hide_ icon (eye). To **show** a hidd
 To **edit** an existing session, click the _Edit_ icon (pencil). A form identical to the one shown for [creating a new session](#new-session) will appear, allowing you to edit the title, modality (only if the session doesn't yet have exam sheets), time range, groups, and columns. When you're finished editing, click the _Save changes_ button.
 
 A non-editing teacher can create sessions, but not exams. They can only remove or edit sessions they have created.
+
+### Exam sheets
+
+When a teacher selects an exam session, she/he can view or print the exam sheets for that session. She/he will need to choose the students whose exam sheets they want to view, and then select one of these two options:
+
+* **Show exam sheets (answer template + questions)**, with a blank answer template followed by the list of questions.
+* **Show answer sheets and student answers**, with the correct answers and the student's answers. If the session is set to _Paper_, the teacher can fill in the student's answers.
+
+Clicking the _Continue_ button will display a list of exam sheets corresponding to the session and the selected students. In the header of this list, the teacher can select:
+* the number of columns for questions and answers, between 1 and 4
+* whether or not to display student photos
+
+Clicking the _Print_ icon in the upper left corner will display a print-ready view.
 
 ## Answer exam
 
