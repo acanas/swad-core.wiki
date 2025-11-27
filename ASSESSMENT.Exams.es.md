@@ -74,7 +74,7 @@ Para **crear una nueva sesión**, el profesor (o profesor no editor) tiene que i
 
 Por último, el profesor tendrá que pulsar en el botón _Crear_.
 
-## Editar sesión
+### Editar sesión
 
 Es posible eliminar, ocultar/mostrar o editar cada una de las sesiones de un examen.
 
@@ -86,13 +86,26 @@ Para **editar** una sesión existente, pulse en el icono _Editar_ (lápiz). Apar
 
 Un profesor no editor puede crear sesiones, pero no exámenes. Y sólo podrá eliminar o editar las sesiones que haya creado.
 
+### Hojas de examen
+
+Cuando el profesor selecciona una sesión de examen, puede ver o imprimir las hojas de examen para esa sesión. Tendrá que elegir los estudiantes cuyas hojas de examen desea ver, y a continuación seleccionar una de estas dos opciones:
+
+* **Mostrar hojas de examen (plantilla de respuestas + preguntas)**, con plantilla para respuestas en blanco (sin rellenar) seguida del listado de preguntas.
+* **Mostrar hojas de soluciones y respuestas del estudiante**, con las respuestas correctas y las respuestas del estudiante. En caso de que la modalidad de la sesión sea _En papel_ el profesor podrá rellenar las respuestas del estudiante.
+
+Al pulsar en el botón _Continuar_ aparecerá un listado de hojas de examen correspondientes a la sesión y a los estudiantes seleccionados. En la cabecera de dicho listado el profesor puede seleccionar:
+* el número de columnas para preguntas y respuestas, entre 1 y 4
+* si se muestran o no las fotos de los estudiantes
+
+Pulsando en el icono _Imprimir_ de la esquina superior izquierda se mostrará una vista lista para imprimir.
+
 ## Responder examen
 
 Los **estudiantes** pueden responder un examen pulsando en el título la sesión en la lista de sesiones del examen. Un estudiante sólo puede responder en una sesión si pertenece a alguno de los grupos asociados a dicha sesión.
 
 Dentro de una sesión, la plataforma genera un examen diferente para cada estudiante, manteniendo el orden original de los conjuntos de preguntas.
 
-Cada vez que un estudiante cambia su respuesta a una pregunta, la respuesta se guarda en la base de datos del servidor. Si la conexión de red se pierde o si el equipo o el navegador del estudiante se bloquea, todo lo que lleva contestado hasta el momento se conserva. El estudiante podrá continuar contestando el examen desde el msimo dispositivo o desde otro si se conecta de nuevo, siempre que la sesión del examen siga abierta y dentro de plazo.
+Cada vez que un estudiante cambia su respuesta a una pregunta, la respuesta se guarda en la base de datos del servidor. Si la conexión de red se pierde o si el equipo o el navegador del estudiante se bloquea, todo lo que lleva contestado hasta el momento se conserva. El estudiante podrá continuar contestando el examen desde el mismo dispositivo o desde otro si se conecta de nuevo, siempre que la sesión del examen siga abierta y dentro de plazo.
 
 ## Resultados
 
