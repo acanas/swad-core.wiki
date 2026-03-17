@@ -311,9 +311,5 @@ Personal information of the user identified:
 * [list of courses](PROFILE.Courses.en) of the user
 * [timetable](PROFILE.Timetable.en)
 * [agenda](PROFILE.Agenda.en)
-* [account](PROFILE.Account.en) data (nickname, email, ID, [password](PROFILE.Password.en))
-* [record card](PROFILE.Record.en) with personal data
-* [institution, center and department](PROFILE.Institution.en)
-* [webs and social networks](PROFILE.Webs.en)
-* [photo](PROFILE.Photo.en)
+* [user account](PROFILE.Account.en) ([password](PROFILE.Password.en), nickname, email, ID, record card with personal data, [photo](PROFILE.Photo.en), institution, center and department, webs and social networks)
 * personal [settings](PROFILE.Settings.en)
