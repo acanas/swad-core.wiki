@@ -91,7 +91,7 @@ Después de la información principal, una ficha de usuario tiene los siguientes
 * **Teléfono**: `<Su teléfono familiar>` (Opcional)
 * **Observaciones**: `<Cualquier comentario general que desee hacer constar>` (Opcional)
 
-## Editar su institución
+## Institución
 
 Para editar su institución, centro, departamento, despacho y teléfono del despacho, pulse en [PERFIL > Cuenta](PROFILE.Account.es) y vaya al recuadro **Institución**.
 
