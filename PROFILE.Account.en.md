@@ -107,9 +107,15 @@ The next two items (centre and department) are mandatory for teachers and are se
 
 The last two items (office and office phone) are optional for teachers and you can type them directly.
 
-## Editing your webs / social networks
+## Webs / social networks
 
-To edit your webs or social networks, enter the complete links to them (full URLs), and finally click on _Save changes_.
+Your webs and social networks will be displayed under your photo to all users who can view your [public profile](SOCIAL.Profiles.en), depending on your [privacy preferences](PROFILE.Preferences.en#privacy).
+
+To edit your webs and social networks, click on [PROFILE > Account](PROFILE.Account.en) and go to **Webs / social nwtworks** box.
+
+In this option you can edit the [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Locator) of your personal home page and the URLs of your profiles in the most common social networks.
+
+All URLs must be **fully typed**. For example, if your X profile were `@OpenSWAD`, you should write `https://x.com/OpenSWAD`. To find out the full URL of your profile in a social network, select and copy-paste it from the [address bar](https://en.wikipedia.org/wiki/Address_bar) of your browser.
 
 ## How to upload / change your photo
 
