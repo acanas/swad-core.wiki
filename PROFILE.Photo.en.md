@@ -20,8 +20,7 @@ A form for uploading or deleting the photo will appear.
 
 ## Privacy of your own photo
 
-To change the privacy of your photo, go to one of these options:
-* [PROFILE > Record](PROFILE.Record.en) > _Upload/Change photo_ > Privacy
+To change the privacy of your photo, go to:
 * [PROFILE > Preferences > Privacy](PROFILE.Preferences.en#privacy)
 
 You can select one of the following privacy options:
