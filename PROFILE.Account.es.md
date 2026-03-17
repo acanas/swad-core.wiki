@@ -109,9 +109,15 @@ Los dos siguientes elementos (centro y departamento) son obligatorios para profe
 
 Los dos últimos elementos (despacho y teléfono del despacho) son opcionales para profesores y puede escribirlos directamente.
 
-## Editar sus webs / redes sociales
+## Webs / redes sociales
 
-Para editar sus webs o redes sociales, introduzca los enlaces completos a ellas (URL completas), y finalmente pulse en _Guardar cambios_.
+Sus webs y redes sociales se muestran bajo su foto a todos los usuarios que puedan ver su [perfil público](SOCIAL.Profiles.es), dependiendo de sus [preferencias de privacidad](PROFILE.Preferences.es#privacidad).
+
+Para editar sus webs y redes sociales, pulse en [PERFIL > Cuenta](PROFILE.Account.es) y vaya al recuadro **Webs / redes sociales**.
+
+En esta opción usted puede editar la [URL](https://es.wikipedia.org/wiki/Localizador_de_recursos_uniforme) de su página web personal y las URL de sus perfiles en las redes sociales más conocidas.
+
+Todas las URL deben **escribirse completas**. Por ejemplo, si su perfil en X fuera `@OpenSWAD`, debería escribir `https://x.com/OpenSWAD`. Para saber cuál es la URL completa de su perfil en una red social, seleccione y copie-pegue la dirección web de la [barra de direcciones](https://es.wikipedia.org/wiki/Barra_de_direcciones) de su navegador.
 
 ## Cómo subir / cambiar su foto
 
