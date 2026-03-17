@@ -9,6 +9,9 @@ Si usted está identificado, la opción **PERFIL > Cuenta** muestra, y le permit
 * Apodo
 * Correo
 * ID (DNI/cédula/pasaporte...)
+* Ficha
+* Institución, centro...
+* Webs / redes sociales
 
 ## Contraseña
 
@@ -64,3 +67,43 @@ Por favor, rellene sus ID. Se trata de un dato **opcional**, pero se recomienda 
     * Un estudiante sólo podrá ver sus calificaciones individualizadas en [ARCHIVOS > Calificaciones](FILES.Marks.es) si ha rellenado su ID y el profesor ha confirmado ese ID.
 
 Si existen varias versiones de su ID (por ejemplo con o sin letra al final), por favor indique todas las versiones.
+
+## Ficha
+
+A user record card displays the main information about the user ([institution](PROFILE.Institution.es), name, nickname, [photo](PROFILE.Photo.es), [webs/social networks](PROFILE.Webs.es)...), and a series of editable fields such as country, date of birth or phone number.
+
+### Editar su ficha
+
+Para rellenar su ficha de usuario, pulse en **PERFIL > Ficha**, edite los campos, y finalmente pulse en _Guardar cambios_.
+
+Después de la información principal, una ficha de usuario tiene los siguientes campos:
+
+* **Sexo***: `<Mujer / Hombre>` (Obligatorio)
+* **Apellido 1***: `<Su primer o único apellido>` (Obligatorio)
+* **Apellido 2**: `<Su segundo apellido, si lo tiene>` (Opcional)
+* **Nombre***: `<Su nombre de pila>` (Obligatorio)
+* **País***: `<Su país>` (Obligatorio)
+* **Lugar de origen**: `<Lugar de origen o nacimiento>` (Opcional)
+* **Fecha de nacimiento**: `<Fecha de nacimiento>` (Opcional)
+* **Dirección local**: `<Su dirección local en el lugar donde estudia/trabaja>` (Opcional)
+* **Teléfono**: `<Su teléfono de contacto principal>` (Opcional)
+* **Dirección familiar**: `<Su dirección principal en el lugar donde vive su familia>` (Opcional)
+* **Teléfono**: `<Su teléfono familiar>` (Opcional)
+* **Observaciones**: `<Cualquier comentario general que desee hacer constar>` (Opcional)
+
+## Editar su institución
+
+* **País**: `<País al que pertenece su institución>` (Obligatorio)
+* **Institución**: `<La institución en la que estudia o trabaja, o de la que proviene>` (Obligatorio)
+* **Centro**: `<El centro en el que estudia o trabaja, o del cual proviene>` (Obligatorio)
+* **Departamento**: `<El departamento en el que trabaja>` (Para profesores, opcional)
+* **Despacho**: `<El despacho u oficina en el que trabaja>` (Para profesores, opcional)
+* **Teléfono**: `<El teléfono de su despacho u oficina>` (Para profesores, opcional)
+
+## Editar sus webs / redes sociales
+
+Para editar sus webs o redes sociales, introduzca los enlaces completos a ellas (URL completas), y finalmente pulse en _Guardar cambios_.
+
+## Cómo subir / cambiar su foto
+
+Para subir una nueva foto o cambiar su foto actual, pulse en [el icono _foto_](PROFILE.Photo.es) (en la parte superior de su ficha).
