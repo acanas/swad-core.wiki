@@ -111,7 +111,7 @@ The last two items (office and office phone) are optional for teachers and you c
 
 Your webs and social networks will be displayed under your photo to all users who can view your [public profile](SOCIAL.Profiles.en), depending on your [privacy preferences](PROFILE.Preferences.en#privacy).
 
-To edit your webs and social networks, click on [PROFILE > Account](PROFILE.Account.en) and go to **Webs / social nwtworks** box.
+To edit your webs and social networks, click on [PROFILE > Account](PROFILE.Account.en) and go to **Webs / social networks** box.
 
 In this option you can edit the [URL](https://en.wikipedia.org/wiki/Uniform_Resource_Locator) of your personal home page and the URLs of your profiles in the most common social networks.
 
