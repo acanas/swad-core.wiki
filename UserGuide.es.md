@@ -309,9 +309,5 @@ Información personal del usuario identificado:
 * [listado de asignaturas](PROFILE.Courses.es) del usuario
 * [horario](PROFILE.Timetable.es)
 * [agenda](PROFILE.Agenda.es)
-* datos de la [cuenta](PROFILE.Account.es) (apodo, correo, ID, [contraseña](PROFILE.Password.es))
-* [ficha](PROFILE.Record.es) con datos personales
-* [institución, centro y departamento](PROFILE.Institution.es)
-* [webs y redes sociales](PROFILE.Webs.es)
-* [foto](PROFILE.Photo.es)
+* [cuenta de usuario](PROFILE.Account.es) ([contraseña](PROFILE.Password.es), apodo, correo, ID, datos personales, [foto](PROFILE.Photo.es), institución, centro y departamento, webs y redes sociales)
 * [ajustes](PROFILE.Settings.es) personales
