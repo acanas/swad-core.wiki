@@ -93,12 +93,21 @@ Después de la información principal, una ficha de usuario tiene los siguientes
 
 ## Editar su institución
 
-* **País**: `<País al que pertenece su institución>` (Obligatorio)
-* **Institución**: `<La institución en la que estudia o trabaja, o de la que proviene>` (Obligatorio)
-* **Centro**: `<El centro en el que estudia o trabaja, o del cual proviene>` (Obligatorio)
-* **Departamento**: `<El departamento en el que trabaja>` (Para profesores, opcional)
-* **Despacho**: `<El despacho u oficina en el que trabaja>` (Para profesores, opcional)
-* **Teléfono**: `<El teléfono de su despacho u oficina>` (Para profesores, opcional)
+Para editar su institución, centro, departamento, despacho y teléfono del despacho, pulse en [PERFIL > Cuenta](PROFILE.Account.es) y vaya al recuadro **Institución**.
+
+En esta opción podrá editar los siguientes elementos:
+* **País de su institución**
+* **Institución**
+* **Centro**
+* **Departamento**
+* **Despacho**
+* **Teléfono del despacho**
+
+Los dos primeros elementos (país e institución) son obligatorios para todos los usuarios y se seleccionan de dos listas desplegables. Si su institución no aparece en la lista desplegable correspondiente, puede ir al [país](SYSTEM.Countries.es) y crear su institución en [PAÍS > Instituciones](COUNTRY.Institutions.es).
+
+Los dos siguientes elementos (centro y departamento) son obligatorios para profesores y también se seleccionan de dos listas desplegables. Si su centro no aparece en la lista desplegable correspondiente, puede ir a su [institución](COUNTRY.Institutions.es) y crear su centro en [INSTITUCIÓN > Centros](INSTITUTION.Centers.es).
+
+Los dos últimos elementos (despacho y teléfono del despacho) son opcionales para profesores y puede escribirlos directamente.
 
 ## Editar sus webs / redes sociales
 
