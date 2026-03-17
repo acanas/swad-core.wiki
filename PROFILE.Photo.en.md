@@ -21,7 +21,7 @@ A form for uploading or deleting the photo will appear.
 ## Privacy of your own photo
 
 To change the privacy of your photo, go to:
-* [PROFILE > Preferences > Privacy](PROFILE.Preferences.en#privacy)
+* [PROFILE > Settings > Privacy](PROFILE.Settings.en#privacy)
 
 You can select one of the following privacy options:
 * _User_: Visible by you and your teachers / your students
