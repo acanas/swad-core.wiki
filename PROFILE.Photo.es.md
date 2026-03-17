@@ -21,8 +21,7 @@ Aparecerá un formulario para subir o eliminar la foto.
 
 ## Privacidad de su propia foto
 
-Para cambiar la privacidad de su foto, vaya a una de estas opciones:
-* [PERFIL > Ficha](PROFILE.Record.es) > Icono _Foto_ (cámara) > Privacidad
+Para cambiar la privacidad de su foto, vaya a:
 * [PERFIL > Preferencias > Privacidad](PROFILE.Preferences.es#privacidad)
 
 Puede seleccionar una de las siguientes opciones de privacidad:
