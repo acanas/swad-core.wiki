@@ -22,7 +22,7 @@ Aparecerá un formulario para subir o eliminar la foto.
 ## Privacidad de su propia foto
 
 Para cambiar la privacidad de su foto, vaya a:
-* [PERFIL > Preferencias > Privacidad](PROFILE.Preferences.es#privacidad)
+* [PERFIL > Ajustes > Privacidad](PROFILE.Settings.es#privacidad)
 
 Puede seleccionar una de las siguientes opciones de privacidad:
 * _Usuario_: Visible por usted y sus profesores / sus estudiantes
