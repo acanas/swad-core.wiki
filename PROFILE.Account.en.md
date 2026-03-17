@@ -89,7 +89,7 @@ After the main information, a user record card has the following fields:
 
 To fill your user record card, edit the fields, and finally click on _Save changes_.
 
-## Editing your institution
+## Institution
 
 To edit your institution, centre, department, office and office phone, click on [PROFILE > Account](PROFILE.Account.en) and go to **Institution** box.
 
