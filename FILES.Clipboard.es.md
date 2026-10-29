@@ -2,7 +2,7 @@
 
 # Portapapeles de archivos
 
-El portapapeles de archivos contiene la ruta al archivo o a la carpeta origen de copia. Para cambiar el origen de copia es necesario que **primero vaya a la zona de archivos en la plataforma donde se encuentre el archivo o carpeta, lo seleccione, y pulse en el icono _Copiar_**.
+El portapapeles de archivos contiene la ruta al archivo o a la carpeta origen de copia. Para cambiar el origen de copia es necesario que vaya a la zona de archivos en la plataforma donde se encuentre el archivo o carpeta, lo seleccione, y pulse en el icono _Copiar_.
 
 Para pegar el archivo o carpeta vaya a la zona de archivos destino y pulse en el icono _Pegar_ en la carpeta deseada. También puede pulsar en la carpeta destino y después seleccionar la opción _Pegar_.
 
