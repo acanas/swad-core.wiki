@@ -2,7 +2,7 @@
 
 # File clipboard
 
-The file clipboard holds the path to the file or folder being copied. To change the source, you must **first navigate to the file area on the platform where the file or folder is located, select it, and click the _Copy_ icon**.
+The file clipboard holds the path to the file or folder being copied. To change the source, you must navigate to the file area on the platform where the file or folder is located, select it, and click the _Copy_ icon.
 
 To paste the file or folder, go to the destination file area and click the _Paste_ icon next the desired folder. Alternatively, you can click on the destination folder and then select the _Paste_ option.
 
